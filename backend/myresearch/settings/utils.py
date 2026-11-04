@@ -13,6 +13,11 @@ def discover(key, default):
     return value
 
 
+def discover_bool(key):
+    raw = discover(key)
+    return bool(int(raw))
+
+
 def discover_list(key, default):
     """
     Get a comma-separated list from os.env with a

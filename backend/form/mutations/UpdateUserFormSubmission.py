@@ -7,6 +7,7 @@ from form.services.update_submission import update_submission
 from form.mutations.utils.inputs import UserFormInput
 from research.models.study import Study
 from research.models.reviews import StatusChange, SubmissionStatus
+from research.notifications import submission_signal
 
 
 class UpdateUserFormSubmission(Mutation):
@@ -51,5 +52,7 @@ class UpdateUserFormSubmission(Mutation):
                 study_id=study.pk,
                 created_by=user,
             )
+
+            submission_signal.send(study)
 
         return cls(ok=True, errors=[])  # type: ignore

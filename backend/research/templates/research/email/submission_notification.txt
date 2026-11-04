@@ -1,0 +1,8 @@
+{% if EMAIL_ACCEPTATION_WARNING %}
+Please note: This is an email from the ACCEPTATION or TESTING version of
+MyResearch. It can be safely ignored.
+{% endif %}
+
+the study {{ study.reference }} - {{study.title}} has been submitted in MyResearch.
+
+To view the study in MyResearch and/or take further action, visit {{edit_url}} (UU network required).

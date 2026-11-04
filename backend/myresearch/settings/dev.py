@@ -26,6 +26,15 @@ CSRF_TRUSTED_ORIGINS = [
     "http://127.0.0.1:5000",
 ] + discover_list("CSRF_TRUSTED_ORIGINS", [])
 
+# Email
+EMAIL_HOST = "localhost"
+EMAIL_PORT = 2525
+EMAIL_FROM = "portaldev.gw@uu.nl"
+EMAIL_ACCEPTATION_WARNING = True
+
+EMAIL_BACKEND = "django.core.mail.backends.filebased.EmailBackend"
+EMAIL_FILE_PATH = "myresearch/django-fake-email"
+
 from .generic_settings import *
 
 try:
