@@ -134,9 +134,12 @@ class FormEvaluator:
         Returns True if *any* response to the trigger question matches the trigger value.
         """
 
-        # If the trigger question for a condition is not visible, the condition's
-        # targer should also not be visible
+        # If the trigger question for a condition is not visible, the condition is considered not met.
         if not self.is_question_visible(condition.trigger_question, repeat_index):
+            return False
+
+        # The same goes for trigger_question's step
+        if not self.is_step_visible(condition.trigger_question.step, repeat_index):
             return False
 
         trigger_responses = self.responses.get(condition.trigger_question.pk, [])
