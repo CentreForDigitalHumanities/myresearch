@@ -322,12 +322,12 @@ class TestFormEvaluatorStepConditions:
         assert evaluator.is_step_visible(step) is True
 
     def test_show_condition_hides_step_when_not_met(
-        self, submission, step, trigger_question
+        self, submission, step, outside_trigger_question
     ):
         """Step with show condition should be hidden when condition is not met."""
         StepCondition.objects.create(
             target_step=step,
-            trigger_question=trigger_question,
+            trigger_question=outside_trigger_question,
             condition_type="show",
             trigger_value={"value": "show_step"},
         )
@@ -367,12 +367,12 @@ class TestFormEvaluatorStepConditions:
         assert evaluator.is_step_visible(step) is True
 
     def test_hide_condition_shows_step_when_not_met(
-        self, submission, step, trigger_question
+        self, submission, step, outside_trigger_question
     ):
         """Step with hide condition should be visible when condition is not met."""
         StepCondition.objects.create(
             target_step=step,
-            trigger_question=trigger_question,
+            trigger_question=outside_trigger_question,
             condition_type="hide",
             trigger_value={"value": "hide_step"},
         )
@@ -383,7 +383,7 @@ class TestFormEvaluatorStepConditions:
         assert evaluator.is_step_visible(step) is True
 
     def test_hide_condition_hides_step_when_met(
-        self, form, step, test_user, trigger_question
+        self, form, step, test_user, outside_trigger_question
     ):
         """Step with hide condition should be hidden when condition is met."""
 
@@ -391,14 +391,14 @@ class TestFormEvaluatorStepConditions:
 
         StepCondition.objects.create(
             target_step=step,
-            trigger_question=trigger_question,
+            trigger_question=outside_trigger_question,
             condition_type="hide",
             trigger_value={"value": SPECIFIC_ANSWER},
         )
 
         submission = UserFormSubmission.objects.create(user=test_user, form=form)
         qr = QuestionResponse.objects.create(
-            question=trigger_question,
+            question=outside_trigger_question,
             answer={"value": SPECIFIC_ANSWER},
         )
         qr.submissions.add(submission)
