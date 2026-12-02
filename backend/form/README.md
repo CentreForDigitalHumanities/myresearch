@@ -134,7 +134,8 @@ These are edge cases, that quickly get very confusing, but here is just some beh
 
 1. Questions in non repeatable steps, cannot trigger questions within repeatable steps.
 2. Questions in repeatable steps can trigger questions in non-repeatable steps. However, this will trigger if only one repeat meets the condition.
-2. Repeatable questions **can** trigger non-repeatable questions, but non-repeatable questions **cannot** trigger a repeatable question.
+3. Non-repeatable questions **can** trigger a repeatable question.
+4. Repeatable questions **cannot** trigger non-repeatable questions
 
 ### Condition Structure
 
