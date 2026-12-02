@@ -125,6 +125,16 @@ Visibility is determined according to the following rules.
 2. If only show conditions exist, the target is visible if **at least one show condition is met**
 3. If only hide conditions exist, the target is hidden if **at least one hide condition is met**
 4. If no conditions exist, the target is **visible by default**
+5. if a question's **trigger question is hidden, the target is also hidden**
+
+### Notes on repeats and conditions
+
+There are currently limits to how conditions can be combined with repeats.
+These are edge cases, that quickly get very confusing, but here is just some behaviour that we are aware of:
+
+1. Questions in non repeatable steps, cannot trigger questions within repeatable steps.
+2. Questions in repeatable steps can trigger questions in non-repeatable steps. However, this will trigger if only one repeat meets the condition.
+2. Repeatable questions **can** trigger non-repeatable questions, but non-repeatable questions **cannot** trigger a repeatable question.
 
 ### Condition Structure
 
