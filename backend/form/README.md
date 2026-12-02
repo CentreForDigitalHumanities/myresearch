@@ -132,8 +132,8 @@ Visibility is determined according to the following rules.
 There are currently limits to how conditions can be combined with repeats.
 These are edge cases, that quickly get very confusing, but here is just some behaviour that we are aware of:
 
-1. Questions in non repeatable steps, cannot trigger questions within repeatable steps.
-2. Questions in repeatable steps can trigger questions in non-repeatable steps. However, this will trigger if only one repeat meets the condition.
+1. Questions in non-repeatable steps, **cannot** trigger questions within repeatable steps.
+2. Questions in repeatable steps **can** trigger questions in non-repeatable steps. However, this will trigger if only **one repeat meets the condition**.
 3. Non-repeatable questions **can** trigger a repeatable question.
 4. Repeatable questions **cannot** trigger non-repeatable questions
 
