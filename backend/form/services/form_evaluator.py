@@ -108,6 +108,14 @@ class FormEvaluator:
         if not show_conditions.exists() and not hide_conditions.exists():
             return True
 
+        # If none of a question's trigger questions are visible, the target
+        # question, will also not be visible
+        if not any(
+            self.is_question_visible(condition.trigger_question, repeat_index)
+            for condition in (hide_conditions | show_conditions)
+        ):
+            return False
+
         # Check show conditions - at least one must be met.
         if show_conditions.exists():
             return any(
@@ -133,14 +141,6 @@ class FormEvaluator:
 
         Returns True if *any* response to the trigger question matches the trigger value.
         """
-
-        # If the trigger question for a condition is not visible, the condition is considered not met.
-        if not self.is_question_visible(condition.trigger_question, repeat_index):
-            return False
-
-        # The same goes for trigger_question's step
-        if not self.is_step_visible(condition.trigger_question.step, repeat_index):
-            return False
 
         trigger_responses = self.responses.get(condition.trigger_question.pk, [])
 
