@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { computed } from "vue";
+import { computed, watch } from "vue";
 import type { QueriedForm } from "../FormWrapper";
 import { useFormState } from "~/composables/useFormState";
 import useVuelidate from "@vuelidate/core";
@@ -24,11 +24,15 @@ const v$ = useVuelidate(
 
 void v$.value.$validate();
 
-watchEffect(() => {
-    if (formObject.value) {
-        useAnnotateErrors(v$.value, formObject.value);
-    }
-});
+watch(
+    formObject,
+    (form) => {
+        if (form) {
+            useAnnotateErrors(v$.value, form);
+        }
+    },
+    { immediate: true, once: true },
+);
 </script>
 
 <template>
