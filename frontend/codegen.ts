@@ -16,6 +16,7 @@ const config: CodegenConfig = {
         "stores/*.ts",
         "middleware/*.ts",
         "shared/validators/*.ts",
+        "!**/node_modules/**",
     ],
     ignoreNoDocuments: true, // for better experience with the watcher,
     generates: {
