@@ -11,16 +11,16 @@ if ("CODEGEN_SCHEMA" in process.env && process.env.CODEGEN_SCHEMA) {
 const config: CodegenConfig = {
     schema,
     documents: [
-        "**/*.vue",
-        "composables/*.ts",
-        "stores/*.ts",
-        "middleware/*.ts",
-        "shared/validators/*.ts",
+        "app/**/*.vue",
+        "app/composables/*.ts",
+        "app/stores/*.ts",
+        "app/middleware/*.ts",
+        "app/shared/validators/*.ts",
         "!**/node_modules/**",
     ],
     ignoreNoDocuments: true, // for better experience with the watcher,
     generates: {
-        "./generated/gql/": {
+        "./app/generated/gql/": {
             preset: "client",
             config: {
                 useTypeImports: true,
