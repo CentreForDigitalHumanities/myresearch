@@ -13,7 +13,7 @@ import type {
     TextQuestionType,
     TrueFalseQuestionType,
     RepeatableStepQuestionType,
-} from "~/generated/gql/graphql";
+} from "~/generated/gql/schema-types";
 import { i18n } from "@/plugins/i18n";
 import { useDisplayFileSize } from "./useDisplayFileSize";
 
