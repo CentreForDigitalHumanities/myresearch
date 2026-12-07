@@ -8,7 +8,7 @@ import type {
     FileUploadQuestionType,
     DateQuestionType,
     SelectQuestionType,
-} from "~/generated/gql/graphql";
+} from "~/generated/gql/schema-types";
 
 type I18nPlugin = typeof import("@/plugins/i18n");
 
@@ -33,6 +33,7 @@ describe("useProcessForm", () => {
     ): TextQuestionType => ({
         __typename: "TextQuestionType",
         questionId: id,
+        responseId: null,
         repeatIndex: 0,
         answer,
         textEn: "Text question",
@@ -57,6 +58,7 @@ describe("useProcessForm", () => {
     ): NumberQuestionType => ({
         __typename: "NumberQuestionType",
         questionId: id,
+        responseId: null,
         repeatIndex: 0,
         answer,
         textEn: "Number question",
@@ -78,6 +80,7 @@ describe("useProcessForm", () => {
     ): TrueFalseQuestionType => ({
         __typename: "TrueFalseQuestionType",
         questionId: id,
+        responseId: null,
         repeatIndex: 0,
         answer,
         textEn: "True/False question",
@@ -98,6 +101,7 @@ describe("useProcessForm", () => {
     ): FileUploadQuestionType => ({
         __typename: "FileUploadQuestionType",
         questionId: id,
+        responseId: null,
         repeatIndex: 0,
         answer,
         textEn: "File upload question",
@@ -119,6 +123,7 @@ describe("useProcessForm", () => {
     ): DateQuestionType => ({
         __typename: "DateQuestionType",
         questionId: id,
+        responseId: null,
         repeatIndex: 0,
         answer,
         textEn: "Date question",
@@ -140,6 +145,7 @@ describe("useProcessForm", () => {
     ): SelectQuestionType => ({
         __typename: "SelectQuestionType",
         questionId: id,
+        responseId: null,
         repeatIndex: 0,
         answer,
         textEn: "Select question",
@@ -253,7 +259,7 @@ describe("useProcessForm", () => {
             const queriedForm = createQueriedForm();
             const { formWithValues } = useProcessForm(queriedForm);
 
-            const step1Question1 = formWithValues.steps[0].questions[0];
+            const step1Question1 = formWithValues.steps[0]!.questions[0]!;
             expect(step1Question1).toHaveProperty("value");
             expect(step1Question1).toHaveProperty("location");
             expect(step1Question1.location).toBe("steps.0.questions.0.value");
@@ -265,7 +271,7 @@ describe("useProcessForm", () => {
 
             const substep1Question1 =
                 // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-                formWithValues.steps[0].substeps![0].questions[0];
+                formWithValues.steps[0]!.substeps![0]!.questions[0]!;
             expect(substep1Question1).toHaveProperty("value");
             expect(substep1Question1).toHaveProperty("location");
             expect(substep1Question1.location).toBe(
@@ -279,14 +285,14 @@ describe("useProcessForm", () => {
             const queriedForm = createQueriedForm();
             const { formWithValues } = useProcessForm(queriedForm);
 
-            const textQuestion = formWithValues.steps[0].questions[0];
+            const textQuestion = formWithValues.steps[0]!.questions[0]!;
             expect(textQuestion.__typename).toBe("TextQuestionType");
             expect(textQuestion.value).toBe("");
         });
 
         it("should use answer value for TextQuestionType when answer exists", () => {
             const form = createQueriedForm();
-            form.steps[0].questions[0] = createTextQuestion(
+            form.steps[0]!.questions[0] = createTextQuestion(
                 "q1",
                 true,
                 1,
@@ -294,7 +300,7 @@ describe("useProcessForm", () => {
             );
             const { formWithValues } = useProcessForm(form);
 
-            const textQuestion = formWithValues.steps[0].questions[0];
+            const textQuestion = formWithValues.steps[0]!.questions[0]!;
             expect(textQuestion.value).toBe("prefilled text");
         });
 
@@ -302,14 +308,14 @@ describe("useProcessForm", () => {
             const queriedForm = createQueriedForm();
             const { formWithValues } = useProcessForm(queriedForm);
 
-            const numberQuestion = formWithValues.steps[0].questions[1];
+            const numberQuestion = formWithValues.steps[0]!.questions[1]!;
             expect(numberQuestion.__typename).toBe("NumberQuestionType");
             expect(numberQuestion.value).toBe(0);
         });
 
         it("should use answer value for NumberQuestionType when answer exists", () => {
             const form = createQueriedForm();
-            form.steps[0].questions[1] = createNumberQuestion(
+            form.steps[0]!.questions[1] = createNumberQuestion(
                 "q2",
                 false,
                 true,
@@ -317,7 +323,7 @@ describe("useProcessForm", () => {
             );
             const { formWithValues } = useProcessForm(form);
 
-            const numberQuestion = formWithValues.steps[0].questions[1];
+            const numberQuestion = formWithValues.steps[0]!.questions[1]!;
             expect(numberQuestion.value).toBe(42);
         });
 
@@ -327,14 +333,14 @@ describe("useProcessForm", () => {
 
             const trueFalseQuestion =
                 // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-                formWithValues.steps[0].substeps![0].questions[0];
+                formWithValues.steps[0]!.substeps![0]!.questions[0]!;
             expect(trueFalseQuestion.__typename).toBe("TrueFalseQuestionType");
             expect(trueFalseQuestion.value).toBe(true);
         });
 
         it("should use answer value for TrueFalseQuestionType when answer exists", () => {
             const form = createQueriedForm();
-            form.steps[0].substeps[0].questions[0] = createTrueFalseQuestion(
+            form.steps[0]!.substeps[0]!.questions[0] = createTrueFalseQuestion(
                 "q3",
                 true,
                 true,
@@ -344,7 +350,7 @@ describe("useProcessForm", () => {
 
             const trueFalseQuestion =
                 // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-                formWithValues.steps[0].substeps![0].questions[0];
+                formWithValues.steps[0]!.substeps![0]!.questions[0]!;
             expect(trueFalseQuestion.value).toBe(false);
         });
 
@@ -354,7 +360,7 @@ describe("useProcessForm", () => {
 
             const fileUploadQuestion =
                 // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-                formWithValues.steps[0].substeps![0].questions[1];
+                formWithValues.steps[0]!.substeps![0]!.questions[1]!;
             expect(fileUploadQuestion.__typename).toBe(
                 "FileUploadQuestionType",
             );
@@ -365,7 +371,7 @@ describe("useProcessForm", () => {
             const queriedForm = createQueriedForm();
             const { formWithValues } = useProcessForm(queriedForm);
 
-            const dateQuestion = formWithValues.steps[1].questions[0];
+            const dateQuestion = formWithValues.steps[1]!.questions[0]!;
             expect(dateQuestion.__typename).toBe("DateQuestionType");
             expect(dateQuestion.value).toBe("");
         });
@@ -374,7 +380,7 @@ describe("useProcessForm", () => {
             const queriedForm = createQueriedForm();
             const { formWithValues } = useProcessForm(queriedForm);
 
-            const selectQuestion = formWithValues.steps[1].questions[1];
+            const selectQuestion = formWithValues.steps[1]!.questions[1]!;
             expect(selectQuestion.__typename).toBe("SelectQuestionType");
             expect(selectQuestion.value).toBe("");
         });
@@ -385,10 +391,10 @@ describe("useProcessForm", () => {
             const queriedForm = createQueriedForm();
             const { formWithValues } = useProcessForm(queriedForm);
 
-            expect(formWithValues.steps[0].questions[0].location).toBe(
+            expect(formWithValues.steps[0]!.questions[0]!.location).toBe(
                 "steps.0.questions.0.value",
             );
-            expect(formWithValues.steps[0].questions[1].location).toBe(
+            expect(formWithValues.steps[0]!.questions[1]!.location).toBe(
                 "steps.0.questions.1.value",
             );
         });
@@ -399,11 +405,11 @@ describe("useProcessForm", () => {
 
             expect(
                 // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-                formWithValues.steps[0].substeps![0].questions[0].location,
+                formWithValues.steps[0]!.substeps![0]!.questions[0]!.location,
             ).toBe("steps.0.substeps.0.questions.0.value");
             expect(
                 // eslint-disable-next-line @typescript-eslint/no-non-null-assertion
-                formWithValues.steps[0].substeps![0].questions[1].location,
+                formWithValues.steps[0]!.substeps![0]!.questions[1]!.location,
             ).toBe("steps.0.substeps.0.questions.1.value");
         });
     });
@@ -414,9 +420,9 @@ describe("useProcessForm", () => {
             const { validationRules } = useProcessForm(queriedForm);
 
             expect(validationRules.steps).toHaveLength(2);
-            expect(validationRules.steps[0].questions).toHaveLength(2);
-            expect(validationRules.steps[0].substeps).toHaveLength(1);
-            expect(validationRules.steps[0].substeps[0].questions).toHaveLength(
+            expect(validationRules.steps[0]!.questions).toHaveLength(2);
+            expect(validationRules.steps[0]!.substeps).toHaveLength(1);
+            expect(validationRules.steps[0]!.substeps[0]!.questions).toHaveLength(
                 2,
             );
         });
@@ -425,7 +431,7 @@ describe("useProcessForm", () => {
             const queriedForm = createQueriedForm();
             const { validationRules } = useProcessForm(queriedForm);
 
-            expect(validationRules.steps[1].substeps).toHaveLength(0);
+            expect(validationRules.steps[1]!.substeps).toHaveLength(0);
         });
     });
 
@@ -435,7 +441,7 @@ describe("useProcessForm", () => {
             const { validationRules } = useProcessForm(queriedForm);
 
             const requiredQuestionRules =
-                validationRules.steps[0].questions[0].value;
+                validationRules.steps[0]!.questions[0]!.value;
             expect(requiredQuestionRules).toHaveProperty("required");
         });
 
@@ -444,7 +450,7 @@ describe("useProcessForm", () => {
             const { validationRules } = useProcessForm(queriedForm);
 
             const notRequiredQuestionRules =
-                validationRules.steps[0].questions[1].value;
+                validationRules.steps[0]!.questions[1]!.value;
             expect(notRequiredQuestionRules).not.toHaveProperty("required");
         });
 
@@ -453,7 +459,7 @@ describe("useProcessForm", () => {
             const { validationRules } = useProcessForm(queriedForm);
 
             const numberQuestionRules =
-                validationRules.steps[0].questions[1].value;
+                validationRules.steps[0]!.questions[1]!.value;
             expect(numberQuestionRules).toHaveProperty("positiveOnly");
         });
 
@@ -484,7 +490,7 @@ describe("useProcessForm", () => {
 
             const { validationRules } = useProcessForm(form);
             const numberQuestionRules =
-                validationRules.steps[0].questions[0].value;
+                validationRules.steps[0]!.questions[0]!.value;
             expect(numberQuestionRules).not.toHaveProperty("positiveOnly");
         });
 
@@ -493,9 +499,9 @@ describe("useProcessForm", () => {
             const { validationRules } = useProcessForm(queriedForm);
 
             const numberQuestionRules =
-                validationRules.steps[0].questions[1].value;
+                validationRules.steps[0]!.questions[1]!.value;
             const positiveValidator =
-                numberQuestionRules.positiveOnly.$validator;
+                numberQuestionRules.positiveOnly!.$validator;
 
             expect(positiveValidator(0, null, null)).toBe(true);
             expect(positiveValidator(10, null, null)).toBe(true);
@@ -507,9 +513,9 @@ describe("useProcessForm", () => {
             const { validationRules } = useProcessForm(queriedForm);
 
             const trueFalseQuestionRules =
-                validationRules.steps[0].substeps[0].questions[0].value;
+                validationRules.steps[0]!.substeps[0]!.questions[0]!.value;
             const requiredValidator =
-                trueFalseQuestionRules.required.$validator;
+                trueFalseQuestionRules.required!.$validator;
 
             expect(requiredValidator(true, null, null)).toBe(true);
             expect(requiredValidator(false, null, null)).toBe(false);
