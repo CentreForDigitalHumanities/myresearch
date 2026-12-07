@@ -111,8 +111,7 @@ const isSubmitted = computed(() => {
                                         "This page shows and overview of the status and available actions for the study",
                                     )
                                 }}
-                                <em>{{ study.title }}</em
-                                >.
+                                <em>{{ study.title }}</em>.
                             </p>
                             <AvailableActions
                                 :study-id="study.id"
