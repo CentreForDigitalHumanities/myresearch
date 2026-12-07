@@ -94,11 +94,18 @@ function finalSubmit(): void {
 }
 
 // Annotate form objects with validation errors whenever they change.
-watchEffect(() => {
-    if (formObject.value) {
-        useAnnotateErrors(v$.value, formObject.value);
-    }
-});
+// On the overview page, explicitly validate first to ensure errors are computed.
+watchEffect(
+    () => {
+        if (formObject.value) {
+            if (selectedStep.value?.isOverview && !v$.value.$dirty) {
+                void v$.value.$validate();
+            }
+            useAnnotateErrors(v$.value, formObject.value);
+        }
+    },
+    { flush: "post" },
+);
 
 // Stepper configuration
 const formStepperConfig = computed<FormStepperConfig | null>(() =>
@@ -152,13 +159,6 @@ const showSubmissionWarning = computed(
     // If we are on the overview step, but we have validation errors, show a warning
     () => !!(selectedStep.value?.isOverview && v$.value.$invalid),
 );
-
-watchEffect(() => {
-    if (formObject.value && showSubmissionWarning.value) {
-        void v$.value.$validate();
-        useAnnotateErrors(v$.value, formObject.value);
-    }
-});
 
 function getAllSteps(form: FormWithValues): CombinedStepWithValues[] {
     return form.steps.flatMap((step) => {
