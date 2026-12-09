@@ -234,14 +234,14 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "How many groups of data subjects are there?",
-            "text_en": "How many groups of data subjects are there?",
-            "text_nl": "Hoeveel groepen datasubjecten zijn er?",
+            "text": "Which groups of data subjects are there?",
+            "text_en": "Which groups of data subjects are there?",
+            "text_nl": "Welke groepen datasubjecten zijn er?",
             "step": 6,
             "form": 1,
-            "description": "<p>Distinguish all groups of people whose personal data you will collect or use (for instance: police officers, Instagram users, primary school pupils).</p>",
-            "description_en": "<p>Distinguish all groups of people whose personal data you will collect or use (for instance: police officers, Instagram users, primary school pupils).</p>",
-            "description_nl": "<p>Onderscheid alle groepen van wie er persoonsgegevens worden verzameld of gebruikt (bijvoorbeeld politieagenten, instagramgebruikers, leerlingen basisschool, etc.).</p>",
+            "description": "<p>Distinguish all groups of people whose personal data you will collect or use (for instance: police officers, Instagram users, primary school pupils, parents of schoolchildren).</p>",
+            "description_en": "<p>Distinguish all groups of people whose personal data you will collect or use (for instance: police officers, Instagram users, primary school pupils, parents of schoolchildren).</p>",
+            "description_nl": "<p>Onderscheid alle groepen van wie er persoonsgegevens worden verzameld of gebruikt (bijvoorbeeld politieagenten, instagramgebruikers, leerlingen basisschool, ouders basisschoolleerlingen etc.).</p>",
             "required": false,
             "_order": 1
         }
@@ -386,9 +386,9 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "Will audio and video files be kept after transcription?",
-            "text_en": "Will audio and video files be kept after transcription?",
-            "text_nl": "Worden audio- en video- opnamen na het transcriberen bewaard?",
+            "text": "Possible audio and video files will be kept after transcribing.",
+            "text_en": "Possible audio and video files will be kept after transcribing.",
+            "text_nl": "Eventuele audio- en video-opnamen worden na het transcriberen bewaard.",
             "step": 8,
             "form": 1,
             "description": "",
@@ -431,7 +431,7 @@
             "form": 1,
             "description": "<p>Every external person, group or organisation that receives personal data needs to be named here.</p>",
             "description_en": "<p>Every external person, group or organisation that receives personal data needs to be named here.</p>",
-            "description_nl": "<p>Elke persoon, groep of instantie die persoonlijke data ontvangt moet hier aangegeven worden.</p>",
+            "description_nl": "<p style=\"margin-bottom: 0.11in;\">Geef hier elke persoon of organisatie op aan wie jij de op de vorige pagina’s gespecificeerde persoonsgegevens verstrekt.</p>",
             "required": false,
             "_order": 0
         }
@@ -657,9 +657,9 @@
             "text_nl": "Voeg documenten toe",
             "step": 12,
             "form": 1,
-            "description": "<p>If one or more relevant documents have been prepared in the context of this research, you can upload them here.</p>\r\n<p>For example:</p>\r\n<ul>\r\n<li>a research proposal approved by a grant provider or client</li>\r\n<li>a DPIA (Data Protection Impact Assessment) or privacy scan</li>\r\n<li>a data management plan (DMP)</li>\r\n<li>a privacy statement</li>\r\n<li>other relevant, privacy-related documents.</li>\r\n</ul>\r\n<p>&nbsp;</p>",
-            "description_en": "<p>If one or more relevant documents have been prepared in the context of this research, you can upload them here.</p>\r\n<p>For example:</p>\r\n<ul>\r\n<li>a research proposal approved by a grant provider or client</li>\r\n<li>a DPIA (Data Protection Impact Assessment) or privacy scan</li>\r\n<li>a data management plan (DMP)</li>\r\n<li>a privacy statement</li>\r\n<li>other relevant, privacy-related documents.</li>\r\n</ul>\r\n<p>&nbsp;</p>",
-            "description_nl": "<p>Als er een of meer relevante documenten zijn opgesteld in het kader van dit onderzoek, kun je die hier uploaden.</p>\r\n<p>Denk bijvoorbeeld aan:</p>\r\n<ul>\r\n<li>een door een subsidieverstrekker of opdrachtgever goedgekeurd onderzoeksvoorstel</li>\r\n<li>een DPIA (Data Protection Impact Assessment) of privacy scan</li>\r\n<li>een datamanagementplan (DMP)</li>\r\n<li>een privacyverklaring</li>\r\n<li>andere relevante, privacy-gerelateerde documenten.</li>\r\n</ul>\r\n<p>&nbsp;</p>",
+            "description": "<p>If one or more relevant documents have been prepared in the context of this research, you can upload them here.</p>\r\n<p>For example:</p>\r\n<ul>\r\n<li>a research proposal approved by a grant provider or client</li>\r\n<li>a DPIA (Data Protection Impact Assessment) or privacy scan</li>\r\n<li>a data management plan (DMP)</li>\r\n<li>a privacy statement</li>\r\n<li>information letters and/or blank consent forms</li>\r\n<li>other relevant, privacy-related documents.</li>\r\n</ul>\r\n<p>&nbsp;</p>",
+            "description_en": "<p>If one or more relevant documents have been prepared in the context of this research, you can upload them here.</p>\r\n<p>For example:</p>\r\n<ul>\r\n<li>a research proposal approved by a grant provider or client</li>\r\n<li>a DPIA (Data Protection Impact Assessment) or privacy scan</li>\r\n<li>a data management plan (DMP)</li>\r\n<li>a privacy statement</li>\r\n<li>information letters and/or blank consent forms</li>\r\n<li>other relevant, privacy-related documents.</li>\r\n</ul>\r\n<p>&nbsp;</p>",
+            "description_nl": "<p>Als er een of meer relevante documenten zijn opgesteld in het kader van dit onderzoek, kun je die hier uploaden.</p>\r\n<p>Denk bijvoorbeeld aan:</p>\r\n<ul>\r\n<li>een door een subsidieverstrekker of opdrachtgever goedgekeurd onderzoeksvoorstel</li>\r\n<li>een DPIA (Data Protection Impact Assessment) of privacy scan</li>\r\n<li>een datamanagementplan (DMP)</li>\r\n<li>een privacyverklaring</li>\r\n<li>informatiebrieven en/of blanco consentformulieren</li>\r\n<li>andere relevante, privacy-gerelateerde documenten.</li>\r\n</ul>\r\n<p>&nbsp;</p>",
             "required": false,
             "_order": 0
         }
@@ -676,9 +676,9 @@
             "text_nl": "Vragen",
             "step": 13,
             "form": 1,
-            "description": "<p>Do you have a question for the privacy officer? Ask it here and, if relevant, use the step number (the circles on the left).</p>",
-            "description_en": "<p>Do you have a question for the privacy officer? Ask it here and, if relevant, use the step number (the circles on the left).</p>",
-            "description_nl": "<p>Heb je een vraag voor de privacy officer? Stel die dan hier en gebruik - indien relevant - het nummer van de stap in de registratie (bolletjes aan de linkerkant).</p>",
+            "description": "<p>Do you have a question for the privacy officer? Ask it here and, if relevant, use the step number (the circles on the left).</p>\r\n<p>NB These questions will only be seen by the privacy officer after submitting your application. For urgent questions please send an e-mail to <a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a></p>",
+            "description_en": "<p>Do you have a question for the privacy officer? Ask it here and, if relevant, use the step number (the circles on the left).</p>\r\n<p>NB These questions will only be seen by the privacy officer after submitting your application. For urgent questions please send an e-mail to <a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a></p>",
+            "description_nl": "<p>Heb je een vraag voor de privacy officer? Stel die dan hier en gebruik - indien relevant - het nummer van de stap in de registratie (bolletjes aan de linkerkant).</p>\r\n<p>NB Deze vragen worden wel pas na indienen gezien door de privacy officer. Voor dringende vragen kun je mailen naar <a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> of <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a></p>",
             "required": false,
             "_order": 0
         }
@@ -709,9 +709,9 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "I am a student.",
-            "text_en": "I am a student.",
-            "text_nl": "Ik ben een student.",
+            "text": "I am a bachelor or master student.",
+            "text_en": "I am a bachelor or master student.",
+            "text_nl": "Ik ben een bachelor- of masterstudent.",
             "step": 13,
             "form": 1,
             "description": "",
@@ -913,52 +913,14 @@
     },
     {
         "model": "form.basequestion",
-        "pk": 74,
-        "fields": {
-            "is_repeatable": false,
-            "annotation_key": null,
-            "step_name_override": false,
-            "text": "Special categories of personal data 2",
-            "text_en": "Special categories of personal data 2",
-            "text_nl": "Bijzondere persoonsgegevens 2",
-            "step": 15,
-            "form": 1,
-            "description": "<p>Do you process any of the categories of special personal data listed below of this group? If so, please check which ones.</p>",
-            "description_en": "<p>Do you process any of the categories of special personal data listed below of this group? If so, please check which ones.</p>",
-            "description_nl": "<p>Verwerk je een van de onderstaande categorieën bijzondere persoonsgegevens van deze groep? Zo ja, vink aan welke.</p>",
-            "required": true,
-            "_order": 8
-        }
-    },
-    {
-        "model": "form.basequestion",
-        "pk": 69,
-        "fields": {
-            "is_repeatable": false,
-            "annotation_key": null,
-            "step_name_override": false,
-            "text": "Categories: 2",
-            "text_en": "Categories: 2",
-            "text_nl": "Categorieën: 2",
-            "step": 15,
-            "form": 1,
-            "description": "",
-            "description_en": "",
-            "description_nl": "",
-            "required": true,
-            "_order": 9
-        }
-    },
-    {
-        "model": "form.basequestion",
         "pk": 73,
         "fields": {
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "Legal exception",
-            "text_en": "Legal exception",
-            "text_nl": "Uitzonderingsgrond 2",
+            "text": "Legal exception unwitting participants",
+            "text_en": "Legal exception unwitting participants",
+            "text_nl": "Uitzonderingsgrond onbewuste deelnemers",
             "step": 15,
             "form": 1,
             "description": "<div>Which exception applies to the processing of special categories of personal data? Please explain if asked.</div>\r\n<div>&nbsp;</div>\r\n<div>You have discussed your response with the privacy officer.</div>",
@@ -994,9 +956,9 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "Legal exception",
-            "text_en": "Legal exception",
-            "text_nl": "Uitzonderingsgrond",
+            "text": "Legal exception consious participants",
+            "text_en": "Legal exception consious participants",
+            "text_nl": "Uitzonderingsgrond bewuste deelnemers",
             "step": 15,
             "form": 1,
             "description": "<div>If you do not have consent, on what exception is the processing of special personal data based? Please explain if necessary.</div>\r\n<div>&nbsp;</div>\r\n<div>You have discussed your response with the privacy officer.</div>",
@@ -1013,9 +975,9 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "Explanation",
-            "text_en": "Explanation",
-            "text_nl": "Toelichting",
+            "text": "Explanation legal exception",
+            "text_en": "Explanation legal exception",
+            "text_nl": "Toelichting uitzonderingsgrond",
             "step": 15,
             "form": 1,
             "description": "",
@@ -1103,25 +1065,6 @@
     },
     {
         "model": "form.basequestion",
-        "pk": 66,
-        "fields": {
-            "is_repeatable": false,
-            "annotation_key": null,
-            "step_name_override": false,
-            "text": "General personal data of this group",
-            "text_en": "General personal data of this group",
-            "text_nl": "Reguliere persoonsgegevens van deze groep 2",
-            "step": 15,
-            "form": 1,
-            "description": "<p>Select all categories of personal data that you collect/proces of this group.</p>",
-            "description_en": "<p>Select all categories of personal data that you collect/proces of this group.</p>",
-            "description_nl": "<p>Selecteer alle categorieën persoonsgegevens die je van deze groep verzamelt/verwerkt.</p>",
-            "required": true,
-            "_order": 18
-        }
-    },
-    {
-        "model": "form.basequestion",
         "pk": 46,
         "fields": {
             "is_repeatable": false,
@@ -1203,16 +1146,16 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "departement / faculty",
-            "text_en": "departement / faculty",
+            "text": "department / faculty",
+            "text_en": "department / faculty",
             "text_nl": "departement / afdeling",
             "step": 16,
             "form": 1,
             "description": "",
             "description_en": "",
             "description_nl": "",
-            "required": false,
-            "_order": 2
+            "required": true,
+            "_order": 1
         }
     },
     {
@@ -1231,7 +1174,7 @@
             "description_en": "",
             "description_nl": "",
             "required": false,
-            "_order": 3
+            "_order": 2
         }
     },
     {
@@ -1246,9 +1189,9 @@
             "text_nl": "Persoon, groep of instantie",
             "step": 17,
             "form": 1,
-            "description": "In case of a person, please also enter their affiliation.",
-            "description_en": "In case of a person, please also enter their affiliation.",
-            "description_nl": "Geef bij een persoon ook diens affiliatie op.",
+            "description": "<p>In case of a person (not recommended), please also enter their affiliation.</p>",
+            "description_en": "<p>In case of a person (not recommended), please also enter their affiliation.</p>",
+            "description_nl": "<p style=\"margin-bottom: 0.11in;\">Geef je een persoon op (niet aanbevolen)? Vermeld dan ook diens affiliatie.</p>",
             "required": true,
             "_order": 0
         }
@@ -1594,23 +1537,11 @@
         "pk": 24,
         "fields": {
             "trigger_question": 57,
-            "condition_type": "show",
+            "condition_type": "hide",
             "trigger_value": {
-                "value": "161"
+                "value": "160"
             },
             "target_question": 42
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 25,
-        "fields": {
-            "trigger_question": 42,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "122"
-            },
-            "target_question": 43
         }
     },
     {
@@ -1642,119 +1573,11 @@
         "pk": 29,
         "fields": {
             "trigger_question": 62,
-            "condition_type": "hide",
+            "condition_type": "show",
             "trigger_value": {
-                "value": "168"
+                "value": "167"
             },
             "target_question": 39
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 30,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "113"
-            },
-            "target_question": 57
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 31,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "114"
-            },
-            "target_question": 57
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 32,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "115"
-            },
-            "target_question": 57
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 33,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "116"
-            },
-            "target_question": 57
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 34,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "117"
-            },
-            "target_question": 57
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 35,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "118"
-            },
-            "target_question": 57
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 36,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "119"
-            },
-            "target_question": 57
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 37,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "120"
-            },
-            "target_question": 57
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 38,
-        "fields": {
-            "trigger_question": 39,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "125"
-            },
-            "target_question": 57
         }
     },
     {
@@ -1807,38 +1630,14 @@
     },
     {
         "model": "form.questioncondition",
-        "pk": 43,
-        "fields": {
-            "trigger_question": 66,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "196"
-            },
-            "target_question": 46
-        }
-    },
-    {
-        "model": "form.questioncondition",
         "pk": 44,
         "fields": {
             "trigger_question": 10,
-            "condition_type": "show",
+            "condition_type": "hide",
             "trigger_value": {
-                "value": "74"
+                "value": "77"
             },
             "target_question": 45
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 45,
-        "fields": {
-            "trigger_question": 10,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "75"
-            },
-            "target_question": 66
         }
     },
     {
@@ -1867,48 +1666,12 @@
     },
     {
         "model": "form.questioncondition",
-        "pk": 49,
-        "fields": {
-            "trigger_question": 62,
-            "condition_type": "hide",
-            "trigger_value": {
-                "value": "168"
-            },
-            "target_question": 69
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 50,
-        "fields": {
-            "trigger_question": 10,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "74"
-            },
-            "target_question": 39
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 51,
-        "fields": {
-            "trigger_question": 10,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "75"
-            },
-            "target_question": 69
-        }
-    },
-    {
-        "model": "form.questioncondition",
         "pk": 52,
         "fields": {
             "trigger_question": 10,
-            "condition_type": "show",
+            "condition_type": "hide",
             "trigger_value": {
-                "value": "74"
+                "value": "77"
             },
             "target_question": 62
         }
@@ -1975,150 +1738,6 @@
     },
     {
         "model": "form.questioncondition",
-        "pk": 59,
-        "fields": {
-            "trigger_question": 10,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "75"
-            },
-            "target_question": 74
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 60,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "206"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 61,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "207"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 62,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "208"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 63,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "209"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 64,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "210"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 65,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "211"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 66,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "212"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 67,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "213"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 68,
-        "fields": {
-            "trigger_question": 69,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "214"
-            },
-            "target_question": 73
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 69,
-        "fields": {
-            "trigger_question": 42,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "123"
-            },
-            "target_question": 43
-        }
-    },
-    {
-        "model": "form.questioncondition",
-        "pk": 70,
-        "fields": {
-            "trigger_question": 73,
-            "condition_type": "show",
-            "trigger_value": {
-                "value": "226"
-            },
-            "target_question": 43
-        }
-    },
-    {
-        "model": "form.questioncondition",
         "pk": 71,
         "fields": {
             "trigger_question": 12,
@@ -2130,16 +1749,63 @@
         }
     },
     {
-        "model": "form.repeatablestepquestion",
-        "pk": 82,
+        "model": "form.questioncondition",
+        "pk": 72,
         "fields": {
-            "repeatable_step": 17,
-            "create_text": "New recipient",
-            "create_text_en": "New recipient",
-            "create_text_nl": "Nieuwe ontvanger",
-            "none_yet_text": "No recipients",
-            "none_yet_text_en": "No recipients",
-            "none_yet_text_nl": "Geen ontvangers"
+            "trigger_question": 39,
+            "condition_type": "hide",
+            "trigger_value": {
+                "value": ""
+            },
+            "target_question": 57
+        }
+    },
+    {
+        "model": "form.questioncondition",
+        "pk": 73,
+        "fields": {
+            "trigger_question": 10,
+            "condition_type": "hide",
+            "trigger_value": {
+                "value": "75"
+            },
+            "target_question": 42
+        }
+    },
+    {
+        "model": "form.questioncondition",
+        "pk": 74,
+        "fields": {
+            "trigger_question": 57,
+            "condition_type": "hide",
+            "trigger_value": {
+                "value": "160"
+            },
+            "target_question": 73
+        }
+    },
+    {
+        "model": "form.questioncondition",
+        "pk": 75,
+        "fields": {
+            "trigger_question": 10,
+            "condition_type": "hide",
+            "trigger_value": {
+                "value": "74"
+            },
+            "target_question": 73
+        }
+    },
+    {
+        "model": "form.questioncondition",
+        "pk": 76,
+        "fields": {
+            "trigger_question": 57,
+            "condition_type": "show",
+            "trigger_value": {
+                "value": "161"
+            },
+            "target_question": 43
         }
     },
     {
@@ -2157,11 +1823,24 @@
     },
     {
         "model": "form.repeatablestepquestion",
+        "pk": 82,
+        "fields": {
+            "repeatable_step": 17,
+            "create_text": "New recipient",
+            "create_text_en": "New recipient",
+            "create_text_nl": "Nieuwe ontvanger",
+            "none_yet_text": "No recipients",
+            "none_yet_text_en": "No recipients",
+            "none_yet_text_nl": "Geen ontvangers"
+        }
+    },
+    {
+        "model": "form.repeatablestepquestion",
         "pk": 75,
         "fields": {
             "repeatable_step": 15,
-            "create_text": "add data subject group",
-            "create_text_en": "add data subject group",
+            "create_text": "Add data subject group",
+            "create_text_en": "Add data subject group",
             "create_text_nl": "Voeg datasubjectgroep toe",
             "none_yet_text": "No data groups",
             "none_yet_text_en": "No data groups",
@@ -3348,222 +3027,6 @@
     },
     {
         "model": "form.selectoption",
-        "pk": 173,
-        "fields": {
-            "label": "Name",
-            "label_en": "Name",
-            "label_nl": "Naam",
-            "default_selected": false,
-            "question": 66,
-            "_order": 0
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 174,
-        "fields": {
-            "label": "Pseudonym, handle or avatar",
-            "label_en": "Pseudonym, handle or avatar",
-            "label_nl": "Pseudoniem, gebruikersnaam of avatar",
-            "default_selected": false,
-            "question": 66,
-            "_order": 1
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 175,
-        "fields": {
-            "label": "Email address",
-            "label_en": "Email address",
-            "label_nl": "E-mailadres",
-            "default_selected": false,
-            "question": 66,
-            "_order": 2
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 176,
-        "fields": {
-            "label": "Other contact details (street address, phone number, etc.)",
-            "label_en": "Other contact details (street address, phone number, etc.)",
-            "label_nl": "Andere contactgegevens (adres, telefoonnummer, etc.)",
-            "default_selected": false,
-            "question": 66,
-            "_order": 3
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 177,
-        "fields": {
-            "label": "Age, date of birth or year of birth",
-            "label_en": "Age, date of birth or year of birth",
-            "label_nl": "Leeftijd, geboortedatum of geboortejaar",
-            "default_selected": false,
-            "question": 66,
-            "_order": 4
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 178,
-        "fields": {
-            "label": "Place/country of birth",
-            "label_en": "Place/country of birth",
-            "label_nl": "Geboorteplaats/ -land",
-            "default_selected": false,
-            "question": 66,
-            "_order": 5
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 179,
-        "fields": {
-            "label": "Sex",
-            "label_en": "Sex",
-            "label_nl": "Geslacht",
-            "default_selected": false,
-            "question": 66,
-            "_order": 6
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 180,
-        "fields": {
-            "label": "Education level",
-            "label_en": "Education level",
-            "label_nl": "Opleiding",
-            "default_selected": false,
-            "question": 66,
-            "_order": 7
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 181,
-        "fields": {
-            "label": "Occupation",
-            "label_en": "Occupation",
-            "label_nl": "Functie",
-            "default_selected": false,
-            "question": 66,
-            "_order": 8
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 182,
-        "fields": {
-            "label": "IP address",
-            "label_en": "IP address",
-            "label_nl": "IP-adres",
-            "default_selected": false,
-            "question": 66,
-            "_order": 9
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 185,
-        "fields": {
-            "label": "Photos",
-            "label_en": "Photos",
-            "label_nl": "Foto's",
-            "default_selected": false,
-            "question": 66,
-            "_order": 10
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 186,
-        "fields": {
-            "label": "Video recordings",
-            "label_en": "Video recordings",
-            "label_nl": "Video-opnamen",
-            "default_selected": false,
-            "question": 66,
-            "_order": 11
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 187,
-        "fields": {
-            "label": "Audio recordings",
-            "label_en": "Audio recordings",
-            "label_nl": "Geluidsopnamen",
-            "default_selected": false,
-            "question": 66,
-            "_order": 12
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 188,
-        "fields": {
-            "label": "Opinions",
-            "label_en": "Opinions",
-            "label_nl": "Meningen",
-            "default_selected": false,
-            "question": 66,
-            "_order": 13
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 189,
-        "fields": {
-            "label": "Experiences",
-            "label_en": "Experiences",
-            "label_nl": "Ervaringen",
-            "default_selected": false,
-            "question": 66,
-            "_order": 14
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 190,
-        "fields": {
-            "label": "Behavioural data",
-            "label_en": "Behavioural data",
-            "label_nl": "Gedrag of gedragingen",
-            "default_selected": false,
-            "question": 66,
-            "_order": 15
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 191,
-        "fields": {
-            "label": "School, study programme or course results",
-            "label_en": "School, study programme or course results",
-            "label_nl": "Diploma's of toetsresultaten",
-            "default_selected": false,
-            "question": 66,
-            "_order": 16
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 196,
-        "fields": {
-            "label": "Other (please specify)",
-            "label_en": "Other (please specify)",
-            "label_nl": "Anders, namelijk:",
-            "default_selected": false,
-            "question": 66,
-            "_order": 17
-        }
-    },
-    {
-        "model": "form.selectoption",
         "pk": 199,
         "fields": {
             "label": "Social media posts",
@@ -3644,114 +3107,6 @@
             "default_selected": false,
             "question": 67,
             "_order": 6
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 206,
-        "fields": {
-            "label": "Data about someone's race, racial identity or ethnicity",
-            "label_en": "Data about someone's race, racial identity or ethnicity",
-            "label_nl": "Gegevens over ras, raciale identiteit of etnische afkomst",
-            "default_selected": false,
-            "question": 69,
-            "_order": 0
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 207,
-        "fields": {
-            "label": "Data about someone's political opinions",
-            "label_en": "Data about someone's political opinions",
-            "label_nl": "Gegevens over politieke opvattingen",
-            "default_selected": false,
-            "question": 69,
-            "_order": 1
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 208,
-        "fields": {
-            "label": "Data about someone's religious or philosophical convictions",
-            "label_en": "Data about someone's religious or philosophical convictions",
-            "label_nl": "Gegevens over religieuze of levensbeschouwelijke overtuigingen",
-            "default_selected": false,
-            "question": 69,
-            "_order": 2
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 209,
-        "fields": {
-            "label": "Biometrical data (intended for the unique identification of a person)",
-            "label_en": "Biometrical data (intended for the unique identification of a person)",
-            "label_nl": "Biometrische gegevens (met het oog op de unieke identificatie van een persoon)",
-            "default_selected": false,
-            "question": 69,
-            "_order": 3
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 210,
-        "fields": {
-            "label": "Data about someone's trade union membership",
-            "label_en": "Data about someone's trade union membership",
-            "label_nl": "Gegevens over vakbondslidmaatschap",
-            "default_selected": false,
-            "question": 69,
-            "_order": 4
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 211,
-        "fields": {
-            "label": "Genetic data",
-            "label_en": "Genetic data",
-            "label_nl": "Genetische gegevens",
-            "default_selected": false,
-            "question": 69,
-            "_order": 5
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 212,
-        "fields": {
-            "label": "Data about someone's health",
-            "label_en": "Data about someone's health",
-            "label_nl": "Gegevens over gezondheid",
-            "default_selected": false,
-            "question": 69,
-            "_order": 6
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 213,
-        "fields": {
-            "label": "Data about someone's sexual behaviour or orientation",
-            "label_en": "Data about someone's sexual behaviour or orientation",
-            "label_nl": "Gegevens over iemands seksueel gedrag of seksuele geaardheid",
-            "default_selected": false,
-            "question": 69,
-            "_order": 7
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 214,
-        "fields": {
-            "label": "Criminal history data (criminal convictions or offences) of participants.",
-            "label_en": "Criminal history data (criminal convictions or offences) of participants.",
-            "label_nl": "Gegevens over het strafrechtelijk verleden (strafrechtelijke veroordelingen of strafbare feiten) van deelnemers.",
-            "default_selected": false,
-            "question": 69,
-            "_order": 8
         }
     },
     {
@@ -3900,30 +3255,6 @@
     },
     {
         "model": "form.selectoption",
-        "pk": 227,
-        "fields": {
-            "label": "Yes",
-            "label_en": "Yes",
-            "label_nl": "Ja",
-            "default_selected": false,
-            "question": 74,
-            "_order": 0
-        }
-    },
-    {
-        "model": "form.selectoption",
-        "pk": 228,
-        "fields": {
-            "label": "No",
-            "label_en": "No",
-            "label_nl": "Nee",
-            "default_selected": false,
-            "question": 74,
-            "_order": 1
-        }
-    },
-    {
-        "model": "form.selectoption",
         "pk": 231,
         "fields": {
             "label": "Faculty of Humanities",
@@ -4008,13 +3339,6 @@
     },
     {
         "model": "form.selectquestion",
-        "pk": 5,
-        "fields": {
-            "multiple": false
-        }
-    },
-    {
-        "model": "form.selectquestion",
         "pk": 33,
         "fields": {
             "multiple": true
@@ -4022,21 +3346,14 @@
     },
     {
         "model": "form.selectquestion",
+        "pk": 5,
+        "fields": {
+            "multiple": false
+        }
+    },
+    {
+        "model": "form.selectquestion",
         "pk": 52,
-        "fields": {
-            "multiple": false
-        }
-    },
-    {
-        "model": "form.selectquestion",
-        "pk": 63,
-        "fields": {
-            "multiple": false
-        }
-    },
-    {
-        "model": "form.selectquestion",
-        "pk": 10,
         "fields": {
             "multiple": false
         }
@@ -4050,6 +3367,20 @@
     },
     {
         "model": "form.selectquestion",
+        "pk": 10,
+        "fields": {
+            "multiple": false
+        }
+    },
+    {
+        "model": "form.selectquestion",
+        "pk": 63,
+        "fields": {
+            "multiple": false
+        }
+    },
+    {
+        "model": "form.selectquestion",
         "pk": 90,
         "fields": {
             "multiple": false
@@ -4057,7 +3388,7 @@
     },
     {
         "model": "form.selectquestion",
-        "pk": 24,
+        "pk": 47,
         "fields": {
             "multiple": false
         }
@@ -4071,7 +3402,7 @@
     },
     {
         "model": "form.selectquestion",
-        "pk": 47,
+        "pk": 24,
         "fields": {
             "multiple": false
         }
@@ -4113,20 +3444,6 @@
     },
     {
         "model": "form.selectquestion",
-        "pk": 74,
-        "fields": {
-            "multiple": false
-        }
-    },
-    {
-        "model": "form.selectquestion",
-        "pk": 69,
-        "fields": {
-            "multiple": true
-        }
-    },
-    {
-        "model": "form.selectquestion",
         "pk": 73,
         "fields": {
             "multiple": false
@@ -4156,13 +3473,6 @@
     {
         "model": "form.selectquestion",
         "pk": 45,
-        "fields": {
-            "multiple": true
-        }
-    },
-    {
-        "model": "form.selectquestion",
-        "pk": 66,
         "fields": {
             "multiple": true
         }
@@ -4326,9 +3636,9 @@
             "name": "Software",
             "name_en": "Software",
             "name_nl": "Software",
-            "description": "<div>Indicate which software packages and (cloud) applications you will be using. Standard office software you use from your local laptop (e.g., Excel, Word) does not need to be listed.</div>\r\n<div></div>\r\n<div>To check which packages have been approved by the UU, consult the <a href=\"https://tools.uu.nl/tooladvisor/\">Tooladvisor</a> in advance.</div>",
-            "description_en": "<div>Indicate which software packages and (cloud) applications you will be using. Standard office software you use from your local laptop (e.g., Excel, Word) does not need to be listed.</div>\r\n<div></div>\r\n<div>To check which packages have been approved by the UU, consult the <a href=\"https://tools.uu.nl/tooladvisor/\">Tooladvisor</a> in advance.</div>",
-            "description_nl": "<div>Geef aan welke softwarepakketten en (cloud)applicatie(s) je gaat gebruiken. Reguliere kantoorsoftware die je vanaf je lokale laptop gebruikt (bijv. Excel, Word) hoef je niet op te voeren.</div>\r\n<div></div>\r\n<div>Om te controleren welke pakketten zijn goedgekeurd door de UU raadpleeg je vooraf de <a href=\"https://tools.uu.nl/tooladvisor/\">Tooladvisor</a>.</div>",
+            "description": "<div>Indicate which software packages and (cloud) applications you will be using. Standard office software you use from your local laptop (e.g., Excel, Word) does not need to be listed.</div>\r\n<div></div>\r\n<div>To check which packages have been approved by the UU, consult the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://tools.uu.nl/tooladvisor/\">Tooladvisor</a> in advance.</div>",
+            "description_en": "<div>Indicate which software packages and (cloud) applications you will be using. Standard office software you use from your local laptop (e.g., Excel, Word) does not need to be listed.</div>\r\n<div></div>\r\n<div>To check which packages have been approved by the UU, consult the <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://tools.uu.nl/tooladvisor/\">Tooladvisor</a> in advance.</div>",
+            "description_nl": "<div>Geef aan welke softwarepakketten en (cloud)applicatie(s) je gaat gebruiken. Reguliere kantoorsoftware die je vanaf je lokale laptop gebruikt (bijv. Excel, Word) hoef je niet op te voeren.</div>\r\n<div></div>\r\n<div>Om te controleren welke pakketten zijn goedgekeurd door de UU raadpleeg je vooraf de <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://tools.uu.nl/tooladvisor/\">Tooladvisor</a>.</div>",
             "slug": "software",
             "form": 1,
             "parent": null,
@@ -5066,9 +4376,9 @@
             "text": "Why is the recipient's country important?",
             "text_en": "Why is the recipient's country important?",
             "text_nl": "Waarom is het land van de ontvanger van belang?",
-            "content": "<p>Personal data may only be shared with recipients in countries that offer an adequate level of data protection. The EU countries, Norway, Iceland, and Switzerland (together the EEA) meet this requirement. Some other countries do as well. Arrangements must be made for transfers to countries that do not meet this requirement. For transfers to countries outside the EEA, please contact the privacy officer: <a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a></p>",
-            "content_en": "<p>Personal data may only be shared with recipients in countries that offer an adequate level of data protection. The EU countries, Norway, Iceland, and Switzerland (together the EEA) meet this requirement. Some other countries do as well. Arrangements must be made for transfers to countries that do not meet this requirement. For transfers to countries outside the EEA, please contact the privacy officer: <a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a></p>",
-            "content_nl": "<p>Persoonsgegevens mogen alleen worden gedeeld met ontvangers in landen die een afdoende niveau van gegevensbescherming bieden. De EU-landen, Noorwegen, IJsland en Zwitserland (samen de EER) voldoen aan deze eis. Sommige andere landen ook. Voor doorgifte aan landen die niet aan deze eis voldoen, moet er iets geregeld worden. Neem voor doorgifte aan landen buiten de EER contact op met de privacy officer: <a href=\"mailto:privacy.gw@uu.nl\">privacy.gw@uu.nl</a> of <a href=\"mailto:privacy.rebo@uu.nl\">privacy.rebo@uu.nl</a></p>",
+            "content": "<p>Personal data may only be shared with recipients in countries that offer an adequate level of data protection. The EU countries, Norway, Iceland, and Liechtenstein (together the EEA) meet this requirement. Some other countries do as well. Arrangements must be made for transfers to countries that do not meet this requirement. For transfers to countries outside the EEA, please contact the privacy officer: <a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a></p>",
+            "content_en": "<p>Personal data may only be shared with recipients in countries that offer an adequate level of data protection. The EU countries, Norway, Iceland, and Liechtenstein (together the EEA) meet this requirement. Some other countries do as well. Arrangements must be made for transfers to countries that do not meet this requirement. For transfers to countries outside the EEA, please contact the privacy officer: <a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a></p>",
+            "content_nl": "<p>Persoonsgegevens mogen alleen worden gedeeld met ontvangers in landen die een afdoende niveau van gegevensbescherming bieden. De EU-landen, Noorwegen, IJsland en Liechtenstein (samen de EER) voldoen aan deze eis. Sommige andere landen ook. Voor doorgifte aan landen die niet aan deze eis voldoen, moet er iets geregeld worden. Neem voor doorgifte aan landen buiten de EER contact op met de privacy officer: <a href=\"mailto:privacy.gw@uu.nl\">privacy.gw@uu.nl</a> of <a href=\"mailto:privacy.rebo@uu.nl\">privacy.rebo@uu.nl</a></p>",
             "_order": 0
         }
     },
@@ -5080,8 +4390,8 @@
             "text": "What is the basis for transfer?",
             "text_en": "What is the basis for transfer?",
             "text_nl": "Wat is de basis voor doorgifte?",
-            "content": "<p>The transfer of personal data to countries other than the EU countries, Norway, Iceland, and Switzerland (together the EEA) is prohibited in principle, but there are several exceptions to make it possible. Discuss with the privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) which exception applies to you.</p>",
-            "content_en": "<p>The transfer of personal data to countries other than the EU countries, Norway, Iceland, and Switzerland (together the EEA) is prohibited in principle, but there are several exceptions to make it possible. Discuss with the privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) which exception applies to you.</p>",
+            "content": "<p>The transfer of personal data to countries other than the EU countries, Norway, Iceland, and Liechtenstein (together the EEA) is prohibited in principle, but there are several exceptions to make it possible. Discuss with the privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) which exception applies to you.</p>",
+            "content_en": "<p>The transfer of personal data to countries other than the EU countries, Norway, Iceland, and Liechtenstein (together the EEA) is prohibited in principle, but there are several exceptions to make it possible. Discuss with the privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) which exception applies to you.</p>",
             "content_nl": "<p>Doorgifte van persoonsgegevens naar andere landen dan de EU-landen, Noorwegen, IJsland en Zwitserland (samen de EER) is in beginsel verboden, maar daarop gelden verschillende uitzonderingen. Bespreek met de privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> of <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) welke uitzondering voor jou in aanmerking komt.</p>",
             "_order": 1
         }
@@ -5185,58 +4495,17 @@
         }
     },
     {
-        "model": "form.textquestion",
-        "pk": 26,
+        "model": "form.stepinfotext",
+        "pk": 57,
         "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 1,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
-        "pk": 86,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 1,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
-        "pk": 1,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 1,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
-        "pk": 9,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 5,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
-        "pk": 14,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 5,
-            "is_email": false
+            "step": 15,
+            "text": "What is legal exception?",
+            "text_en": "What is legal exception?",
+            "text_nl": "Wat is een uitzonderingsgrond?",
+            "content": "<p><span data-teams=\"true\">As a rule, the processing of special categories of personal data is prohibited. If you want to use such data despite this ban, you need a so-called legal exception. This is usually “the explicit consent of the data subject”, but other legal exceptions exist. These are listed in the form.</span></p>\r\n<p><span data-teams=\"true\">For more information, please contact the privacy officers.</span></p>",
+            "content_en": "<p><span data-teams=\"true\">As a rule, the processing of special categories of personal data is prohibited. If you want to use such data despite this ban, you need a so-called legal exception. This is usually “the explicit consent of the data subject”, but other legal exceptions exist. These are listed in the form.</span></p>\r\n<p><span data-teams=\"true\">For more information, please contact the privacy officers.</span></p>",
+            "content_nl": "<p style=\"margin-bottom: 0.11in;\">De verwerking van bijzondere persoonsgegevens is in principe verboden. Wil je dergelijke gegevens toch gebruiken, dan heb je een zg. uitzonderingsgrond nodig. Meestal is dit “de uitdrukkelijke toestemming van het datasubject”, maar er bestaan ook andere uitzonderingsgronden. Deze worden in het formulier opgesomd.</p>\r\n<p style=\"margin-bottom: 0.11in;\">Neem voor meer informatie contact op met de privacy officers.</p>",
+            "_order": 7
         }
     },
     {
@@ -5263,12 +4532,23 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 78,
+        "pk": 26,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
             "placeholder_nl": null,
             "lines": 1,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 14,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 5,
             "is_email": false
         }
     },
@@ -5296,7 +4576,7 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 27,
+        "pk": 86,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
@@ -5307,12 +4587,45 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 48,
+        "pk": 78,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 9,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
             "placeholder_nl": null,
             "lines": 5,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 1,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 27,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
             "is_email": false
         }
     },
@@ -5329,13 +4642,13 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 79,
+        "pk": 48,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
             "placeholder_nl": null,
-            "lines": 1,
-            "is_email": true
+            "lines": 5,
+            "is_email": false
         }
     },
     {
@@ -5362,12 +4675,34 @@
     },
     {
         "model": "form.textquestion",
+        "pk": 79,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
+            "is_email": true
+        }
+    },
+    {
+        "model": "form.textquestion",
         "pk": 13,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
             "placeholder_nl": null,
             "lines": 5,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 81,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
             "is_email": false
         }
     },
@@ -5395,28 +4730,6 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 81,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 1,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
-        "pk": 29,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 1,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
         "pk": 25,
         "fields": {
             "placeholder": "",
@@ -5439,7 +4752,7 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 30,
+        "pk": 29,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
@@ -5456,6 +4769,17 @@
             "placeholder_en": "",
             "placeholder_nl": null,
             "lines": 5,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 30,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
             "is_email": false
         }
     },
