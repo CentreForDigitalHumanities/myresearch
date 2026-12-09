@@ -1,10 +1,10 @@
 import { useMutation } from "@vue/apollo-composable";
 import { graphql } from "~/generated/gql";
-import type { UpdateUserFormSubmission } from "~/generated/gql/graphql";
 import { useNotification } from "~/composables/useNotification";
 import { useI18n } from "vue-i18n";
 import type { CombinedStepWithValues } from "~/composables/useProcessForm";
 import useFormDataToMutationInput from "~/composables/useFormDataToMutationInput";
+import type { UpdateUserFormSubmission } from "~/generated/gql/schema-types";
 
 const UPDATE_USER_FORM = graphql(`
     mutation SaveFormSubmission(

@@ -145,7 +145,7 @@ const firstStepSelected = computed(() => {
         return false;
     }
     const steps = allSteps.value;
-    return steps[0].slug === selected.slug;
+    return steps[0]?.slug === selected.slug;
 });
 
 const showSubmissionWarning = computed(
