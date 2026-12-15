@@ -69,6 +69,18 @@ def deduplicate_select_options(apps, schema_editor):
             seen_options[label_key][1].add(option.question_id)
 
 
+def _trigger_value_contains(trigger_value, option_id: int) -> bool:
+    """Check whether a trigger_value dict references the given option ID in any format."""
+    if not isinstance(trigger_value, dict):
+        return False
+    value = trigger_value.get("value")
+    if isinstance(value, list):
+        return any(str(v) == str(option_id) for v in value)
+    if isinstance(value, str):
+        return any(p.strip() == str(option_id) for p in value.split(","))
+    return str(value) == str(option_id) if value is not None else False
+
+
 def _replace_option_id_in_trigger_value(
     trigger_value, substituted_option_id: int, substituting_option_id: int
 ):
@@ -77,13 +89,18 @@ def _replace_option_id_in_trigger_value(
         return trigger_value
     value = trigger_value.get("value")
 
-    # { "value": [1, 2, 3] }: proscribed by the spec (form/README.md) but not used in practice.
+    # { "value": [1, 2, 3] }: proscribed by the spec (form/README.md).
     if isinstance(value, list):
         trigger_value["value"] = [
-            substituting_option_id if v == substituted_option_id else v for v in value
+            (
+                substituting_option_id
+                if str(v) == str(substituted_option_id)
+                else v
+            )
+            for v in value
         ]
 
-    # { "value": "1,2,3" }: not used, but supported just in case.
+    # { "value": "1,2,3" } and { "value": "1" }: used in practice in current fixtures.
     elif isinstance(value, str):
         parts = value.split(",")
         trigger_value["value"] = ",".join(
@@ -94,10 +111,6 @@ def _replace_option_id_in_trigger_value(
             )
             for p in parts
         )
-
-    # { "value": "1" }: used in practice in current fixtures.
-    elif value == substituted_option_id:
-        trigger_value["value"] = substituting_option_id
     return trigger_value
 
 
@@ -112,13 +125,14 @@ def update_conditions_for(
     QuestionCondition = apps.get_model("form", "QuestionCondition")
 
     for model in (StepCondition, QuestionCondition):
-        for condition in model.objects.filter(
-            trigger_value__contains={"value": substituted_option_id}
-        ):
-            condition.trigger_value = _replace_option_id_in_trigger_value(
-                condition.trigger_value, substituted_option_id, substituting_option_id
-            )
-            condition.save(update_fields=["trigger_value"])
+        for condition in model.objects.all():
+            if _trigger_value_contains(condition.trigger_value, substituted_option_id):
+                condition.trigger_value = _replace_option_id_in_trigger_value(
+                    condition.trigger_value,
+                    substituted_option_id,
+                    substituting_option_id,
+                )
+                condition.save(update_fields=["trigger_value"])
 
 
 def restore_option_assignments(apps, schema_editor):
