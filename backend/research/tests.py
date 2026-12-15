@@ -366,6 +366,33 @@ class TestStudyManagerAnnotations:
         # Should have custom title
         assert study_with_annotations.title == "Custom Title"
 
+    def test_empty_title_annotation_falls_back_to_default(self, form, normal_user):
+        """Test that an empty string title is replaced by the default title."""
+        step = Step.objects.create(name="Step", slug="step", form=form)
+
+        title_q = TextQuestion.objects.create(
+            text="Study Title",
+            step=step,
+            annotation_key="title",
+        )
+
+        study = Study.objects.create(created_by=normal_user)
+        submission = UserFormSubmission.objects.create(
+            user=normal_user,
+            form=form,
+            study=study,
+        )
+
+        response = QuestionResponse.objects.create(
+            question=title_q,
+            answer={"value": ""},
+        )
+        response.submissions.add(submission)
+
+        study_with_annotations = Study.objects.get(pk=study.pk)
+
+        assert "Study created on" in study_with_annotations.title
+
 
 ##############################
 # DeleteStudy Mutation Tests #
