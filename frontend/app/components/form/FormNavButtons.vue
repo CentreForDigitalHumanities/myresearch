@@ -1,6 +1,7 @@
 <script lang="ts" setup>
 import { BSButton } from "cdh-vue-lib";
 import { Send } from "lucide-vue-next";
+import type { CombinedStepWithValues } from "~/composables/useProcessForm";
 
 interface Props {
     selectedStep: CombinedStepWithValues;
@@ -59,8 +60,8 @@ function findCurrentStepIndex(): number {
 
 function getAdjacentStepSlug(offset: 1 | -1): string {
     const index = findCurrentStepIndex();
-    const target = navigableSteps.value.at(index + offset);
-    if (!target) {
+    const target = navigableSteps.value[index + offset];
+    if (index === -1 || !target) {
         return props.selectedStep.slug;
     }
     return target.slug;
