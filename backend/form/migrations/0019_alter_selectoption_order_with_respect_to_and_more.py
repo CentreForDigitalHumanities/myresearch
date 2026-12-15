@@ -92,11 +92,7 @@ def _replace_option_id_in_trigger_value(
     # { "value": [1, 2, 3] }: proscribed by the spec (form/README.md).
     if isinstance(value, list):
         trigger_value["value"] = [
-            (
-                substituting_option_id
-                if str(v) == str(substituted_option_id)
-                else v
-            )
+            (substituting_option_id if str(v) == str(substituted_option_id) else v)
             for v in value
         ]
 
