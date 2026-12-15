@@ -33,6 +33,9 @@ def copy_option_assignments(apps, schema_editor):
 def deduplicate_select_options(apps, schema_editor):
     """
     Part of the forward migrations: deduplicate identical SelectOptions.
+
+    Also makes sure that conditions pointing to deleted SelectOptions are
+    updated to point to the deduped SelectOption instead.
     """
     SelectOption = apps.get_model("form", "SelectOption")
     SelectOptionLink = apps.get_model("form", "SelectOptionLink")
@@ -50,13 +53,72 @@ def deduplicate_select_options(apps, schema_editor):
 
         # Seen label. Delete if it's linked to a question that has already been seen for this label.
         elif option.question_id not in seen_options[label_key][1]:
+
             # Update any SelectOptionLink instances that reference this duplicate.
             SelectOptionLink.objects.filter(option_id=option.pk).update(
                 option_id=seen_options[label_key][0]
             )
+
+            # Update any conditions that reference this duplicate.
+            update_conditions_for(
+                apps, schema_editor, option.pk, seen_options[label_key][0]
+            )
+
             # Delete the duplicate SelectOption.
             option.delete()
             seen_options[label_key][1].add(option.question_id)
+
+
+def _replace_option_id_in_trigger_value(
+    trigger_value, substituted_option_id: int, substituting_option_id: int
+):
+    """Replace substituted_option_id with substituting_option_id inside a trigger_value dict."""
+    if not isinstance(trigger_value, dict):
+        return trigger_value
+    value = trigger_value.get("value")
+
+    # { "value": [1, 2, 3] }: proscribed by the spec (form/README.md) but not used in practice.
+    if isinstance(value, list):
+        trigger_value["value"] = [
+            substituting_option_id if v == substituted_option_id else v for v in value
+        ]
+
+    # { "value": "1,2,3" }: not used, but supported just in case.
+    elif isinstance(value, str):
+        parts = value.split(",")
+        trigger_value["value"] = ",".join(
+            (
+                str(substituting_option_id)
+                if p.strip() == str(substituted_option_id)
+                else p
+            )
+            for p in parts
+        )
+
+    # { "value": "1" }: used in practice in current fixtures.
+    elif value == substituted_option_id:
+        trigger_value["value"] = substituting_option_id
+    return trigger_value
+
+
+def update_conditions_for(
+    apps, schema_editor, substituted_option_id: int, substituting_option_id: int
+):
+    """
+    Update any conditions that reference the substituted SelectOption (which is
+    being replaced) with the substituting SelectOption instead.
+    """
+    StepCondition = apps.get_model("form", "StepCondition")
+    QuestionCondition = apps.get_model("form", "QuestionCondition")
+
+    for model in (StepCondition, QuestionCondition):
+        for condition in model.objects.filter(
+            trigger_value__contains={"value": substituted_option_id}
+        ):
+            condition.trigger_value = _replace_option_id_in_trigger_value(
+                condition.trigger_value, substituted_option_id, substituting_option_id
+            )
+            condition.save(update_fields=["trigger_value"])
 
 
 def restore_option_assignments(apps, schema_editor):
