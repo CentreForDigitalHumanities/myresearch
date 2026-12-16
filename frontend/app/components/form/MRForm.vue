@@ -109,7 +109,11 @@ useWatchQuestions(watchedQuestions, () => {
                     "
                     @blur="handleStepNameOverride(question)"
                 />
-                <RepeatableQuestionButtons :question="question" :step="step" />
+                <RepeatableQuestionButtons
+                    v-if="question.isRepeatable"
+                    :question="question"
+                    :step="step"
+                />
                 <div
                     v-for="error of question.errors ?? []"
                     :key="error.$uid"

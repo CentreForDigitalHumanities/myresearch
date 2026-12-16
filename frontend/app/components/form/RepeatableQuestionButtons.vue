@@ -129,11 +129,7 @@ async function handleAddRepeat(question: QuestionWithValue): Promise<void> {
 
 async function handleDeleteRepeat(question: QuestionWithValue): Promise<void> {
     const userSubmissionId = submissionId.value;
-    if (
-        !userSubmissionId ||
-        question.repeatIndex === null ||
-        question.repeatIndex === undefined
-    ) {
+    if (!userSubmissionId || question.repeatIndex === null) {
         return;
     }
 
@@ -160,7 +156,7 @@ async function handleDeleteRepeat(question: QuestionWithValue): Promise<void> {
 
 <template>
     <button
-        v-if="question.isRepeatable && !isOnlyOccurrence(question)"
+        v-if="!isOnlyOccurrence(question)"
         type="button"
         class="text-danger link-underline-danger border-0"
         @click="handleDeleteRepeat(question)"
@@ -171,7 +167,7 @@ async function handleDeleteRepeat(question: QuestionWithValue): Promise<void> {
         </div>
     </button>
     <BSButton
-        v-if="question.isRepeatable && isLastOccurrence(question)"
+        v-if="isLastOccurrence(question)"
         type="button"
         variant="primary"
         class="w-100 align-self-stretch mt-3"
