@@ -15,12 +15,17 @@ const isSeenMap = computed<
     true: { label: t("Yes"), colorClass: "text-bg-info" },
     false: { label: t("No"), colorClass: "text-bg-gray" },
 }));
+
+const badgeData = computed(
+    () => isSeenMap.value[props.isSeen.toString()] ?? null,
+);
 </script>
 
 <template>
     <span
-        :class="`badge rounded-pill ${isSeenMap[String(props.isSeen)].colorClass}`"
+        v-if="badgeData"
+        :class="`badge rounded-pill ${badgeData.colorClass}`"
     >
-        {{ isSeenMap[String(props.isSeen)].label }}
+        {{ badgeData.label }}
     </span>
 </template>

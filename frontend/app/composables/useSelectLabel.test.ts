@@ -3,6 +3,9 @@ import { useSelectLabel } from "~/composables/useSelectLabel";
 
 const createQuestion = (value: string): SelectQuestionWithValue => ({
     __typename: "SelectQuestionType",
+    answer: null,
+    repeatIndex: null,
+    responseId: null,
     questionId: "question1",
     textEn: "Question 1",
     textNl: "Vraag 1",

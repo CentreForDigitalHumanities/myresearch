@@ -50,6 +50,13 @@ def trigger_question(step: Step) -> TextQuestion:
 
 
 @pytest.fixture
+def outside_trigger_question(form: MRForm) -> TextQuestion:
+    """Create a trigger question in a different step than `step`, for step conditions."""
+    other_step = Step.objects.create(name="Other Step", slug="other-step", form=form)
+    return TextQuestion.objects.create(text="Outside Trigger", step=other_step)
+
+
+@pytest.fixture
 def target_question(step: Step) -> TextQuestion:
     """Create a target question for conditions."""
     return TextQuestion.objects.create(

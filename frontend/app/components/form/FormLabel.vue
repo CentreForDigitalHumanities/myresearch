@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { BaseQuestionInterface } from "~/generated/gql/graphql";
+import type { BaseQuestionInterface } from "~/generated/gql/schema-types";
 
 interface Props {
     question: Pick<

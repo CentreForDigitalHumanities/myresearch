@@ -86,8 +86,8 @@ class Command(BaseCommand):
                 sorted_data.extend(models_by_name[model])
 
             # Write to final output
-            with open(output_path, "w") as f:
-                json.dump(sorted_data, f, indent=4)
+            with open(output_path, "w", encoding="utf-8") as f:
+                json.dump(sorted_data, f, indent=4, ensure_ascii=False)
 
             self.stdout.write(
                 self.style.SUCCESS(f"Successfully dumped fixture to {output_path}")

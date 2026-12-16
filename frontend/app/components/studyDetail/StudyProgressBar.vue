@@ -68,7 +68,7 @@ const progressItems = computed(() => {
                         }"
                     ></span>
                     <span class="d-flex flex-column">
-                        <span class="lh-1">{{ $t(progressItem.label) }}</span>
+                        <span class="lh-1">{{ $t(progressItem.label ?? "") }}</span>
                         <span
                             v-if="progressItem.createdAt"
                             style="font-size: 0.7em; line-height: 1.3"

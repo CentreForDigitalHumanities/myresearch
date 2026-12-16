@@ -6,7 +6,7 @@ from django.utils import timezone
 from datetime import datetime
 from research.models.reviews import StatusChange, SubmissionStatus
 from django.db.models import Exists, F, OuterRef, Subquery, Value, CharField, Func
-from django.db.models.functions import Concat, Coalesce, Cast, Extract
+from django.db.models.functions import Concat, Coalesce, Cast, Extract, NullIf
 
 
 class StudyManager(BaseMRManager):
@@ -104,8 +104,16 @@ class StudyManager(BaseMRManager):
             default_title_str, function="to_jsonb", output_field=models.JSONField()
         )
 
+        empty_string = Value("", output_field=models.JSONField())
+
         return queryset.annotate(
-            title=Coalesce(F("title"), default_title, output_field=models.JSONField())
+            # If we don't have a title, use the default
+            title=Coalesce(
+                # If the title is an empty string, treat it as null
+                NullIf(F("title"), empty_string, output_field=models.JSONField()),
+                default_title,
+                output_field=models.JSONField(),
+            )
         )
 
     def with_answers_by_annotation_key(self, queryset):

@@ -10,8 +10,8 @@ export default defineVitestConfig({
     },
     resolve: {
         alias: {
-            "~": path.resolve(import.meta.dirname, "./"),
-            "@": path.resolve(import.meta.dirname, "./"),
+            "~": path.resolve(import.meta.dirname, "./app"),
+            "@": path.resolve(import.meta.dirname, "./app"),
         },
     },
 });

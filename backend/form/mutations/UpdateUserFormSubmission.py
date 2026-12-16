@@ -1,6 +1,8 @@
 from graphene import List, Mutation, NonNull, ResolveInfo, Boolean
 from graphene_django.types import ErrorType
 
+from form.services.form_evaluator import FormEvaluator
+from form.models.responses import UserFormSubmission
 from form.mutations.utils.inputs import UserFormInput
 from main.models import User
 from form.services.update_submission import update_submission
@@ -47,6 +49,7 @@ class UpdateUserFormSubmission(Mutation):
         study: Study = submission.study  # type: ignore
 
         if finalize:
+            delete_hidden_answers(submission)
             StatusChange.objects.create(
                 status=SubmissionStatus.SUBMITTED,
                 study_id=study.pk,
@@ -56,3 +59,18 @@ class UpdateUserFormSubmission(Mutation):
             submission_signal.send(study)
 
         return cls(ok=True, errors=[])  # type: ignore
+
+
+def delete_hidden_answers(submission: UserFormSubmission):
+    """
+    Helper function that checks if there are answers to questions that are not
+    visible and deletes these. Gets called when a user finalizes a submission.
+    """
+
+    evaluator = FormEvaluator(submission)
+
+    responses = submission.responses.all()
+
+    for response in responses:
+        if not evaluator.is_question_visible(response.question, response.repeat_index):
+            response.delete()
