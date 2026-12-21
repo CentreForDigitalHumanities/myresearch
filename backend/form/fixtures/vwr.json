@@ -4014,7 +4014,7 @@
             "text_nl": "Wanneer heb ik meerdere doelen?",
             "content": "<p>There are multiple purposes when your research questions, hypotheses or things you want to achieve cannot be grouped under a single denominator.</p>",
             "content_en": "<p>There are multiple purposes when your research questions, hypotheses or things you want to achieve cannot be grouped under a single denominator.</p>",
-            "content_nl": "<p>Er is sprake van meerdere doelen als je onderzoeksvragen, je hypothesen of de dingen die je wilt bereiken, niet onder &eacute;&eacute;n noemer te vatten zijn.</p>",
+            "content_nl": "<p>Er is sprake van meerdere doelen als je onderzoeksvragen, je hypothesen of de dingen die je wilt bereiken, niet onder één noemer te vatten zijn.</p>",
             "_order": 1
         }
     },
@@ -4322,7 +4322,7 @@
             "text_nl": "Wat is het verschil tussen anonimisering en pseudonimisering?",
             "content": "<p>With anonymization, it is permanently impossible to link your research data to specific individuals. With pseudonymization, this is indeed possible, for example by replacing personal data in a data file with codes and storing the meaning of those codes in a separate key file. With anonymization, the GDPR no longer applies, whereas it does with pseudonymization. Pseudonymization is primarily a security method. See also the <a href=\"https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html\" target=\"_blank\" rel=\"noopener\">Data Privacy Handbook</a>.</p>",
             "content_en": "<p>With anonymization, it is permanently impossible to link your research data to specific individuals. With pseudonymization, this is indeed possible, for example by replacing personal data in a data file with codes and storing the meaning of those codes in a separate key file. With anonymization, the GDPR no longer applies, whereas it does with pseudonymization. Pseudonymization is primarily a security method. See also the <a href=\"https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html\" target=\"_blank\" rel=\"noopener\">Data Privacy Handbook</a>.</p>",
-            "content_nl": "<p>Bij anonimisering is het definitief onmogelijk om jouw onderzoeksgegevens in verband te brengen met specifieke personen. Bij pseudonimisering is dat w&eacute;l mogelijk, bijvoorbeeld door persoonsgegevens in een databestand te vervangen door codes en de betekenis van die codes op te slaan in een afzonderlijk sleutelbestand. Bij anonimisering geldt de AVG niet meer, bij pseudonimisering wel. Pseudonimisering is in de eerste plaats een beveiligingsmethode. Zie ook het <a href=\"https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html\" target=\"_blank\" rel=\"noopener\">Data Privacy Handbook</a>.</p>",
+            "content_nl": "<p>Bij anonimisering is het definitief onmogelijk om jouw onderzoeksgegevens in verband te brengen met specifieke personen. Bij pseudonimisering is dat wél mogelijk, bijvoorbeeld door persoonsgegevens in een databestand te vervangen door codes en de betekenis van die codes op te slaan in een afzonderlijk sleutelbestand. Bij anonimisering geldt de AVG niet meer, bij pseudonimisering wel. Pseudonimisering is in de eerste plaats een beveiligingsmethode. Zie ook het <a href=\"https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html\" target=\"_blank\" rel=\"noopener\">Data Privacy Handbook</a>.</p>",
             "_order": 4
         }
     },
@@ -4418,9 +4418,9 @@
             "text": "What do we mean by 'security protocol' and by 'project members?",
             "text_en": "What do we mean by 'security protocol' and by 'project members?",
             "text_nl": "Wat bedoelen we met een beveiligingsprotocol en met projectmedewerkers?",
-            "content": "<p>A security protocol contains agreements and instructions that everyone involved in a study (i.e. every &lsquo;project staff member&rsquo;) must follow, such as transcription assistants, data stewards, and secretarial staff. The goal is to elevate security within the study to a level higher than the current baseline standard.&nbsp;</p>",
-            "content_en": "<p>A security protocol contains agreements and instructions that everyone involved in a study (i.e. every &lsquo;project staff member&rsquo;) must follow, such as transcription assistants, data stewards, and secretarial staff. The goal is to elevate security within the study to a level higher than the current baseline standard.&nbsp;</p>",
-            "content_nl": "<p>Een beveiligingsprotocol bevat afspraken en instructies waaraan iedereen die bij een studie betrokken is (dus elke 'projectmedewerker') zich moet houden, zoals onderzoekers, transcriptieassistenten, datastewards en secretari&euml;le medewerkers. Het doel is om de beveiliging binnen de studie naar een hoger niveau te brengen dan het geldende basisniveau.</p>",
+            "content": "<p>A security protocol contains agreements and instructions that everyone involved in a study (i.e. every 'project staff member') must follow, such as transcription assistants, data stewards, and secretarial staff. The goal is to elevate security within the study to a level higher than the current baseline standard. </p>",
+            "content_en": "<p>A security protocol contains agreements and instructions that everyone involved in a study (i.e. every 'project staff member') must follow, such as transcription assistants, data stewards, and secretarial staff. The goal is to elevate security within the study to a level higher than the current baseline standard. </p>",
+            "content_nl": "<p>Een beveiligingsprotocol bevat afspraken en instructies waaraan iedereen die bij een studie betrokken is (dus elke 'projectmedewerker') zich moet houden, zoals onderzoekers, transcriptieassistenten, datastewards en secretariële medewerkers. Het doel is om de beveiliging binnen de studie naar een hoger niveau te brengen dan het geldende basisniveau.</p>",
             "_order": 5
         }
     },
