@@ -45,7 +45,7 @@ definePageMeta({
                                 keypath=" Currently, MyResearch consists of a {processingRegister} for personal data. In the future, you will also be able to generate data management plans and request ethical assessment here. The processing register is a requirement under the GDPR (General Data Protection Regulation)."
                             >
                                 <template #processingRegister>
-                                    <i>{{ $t( "processing register" ) }}</i>
+                                    <em>{{ $t( "processing register" ) }}</em>
                                 </template>
                             </i18n-t>
                         </li>

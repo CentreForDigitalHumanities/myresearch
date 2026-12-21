@@ -68,8 +68,8 @@
             "text_nl": "Medeonderzoeker(s) UU",
             "step": 2,
             "form": 1,
-            "description": "<p>Are any other individuals within UU involved in the study? If yes, please add the researcher(s).</p>",
-            "description_en": "<p>Are any other individuals within UU involved in the study? If yes, please add the researcher(s).</p>",
+            "description": "<p>Are any other individuals within UU involved in the study? If so, please add the researcher(s).</p>",
+            "description_en": "<p>Are any other individuals within UU involved in the study? If so, please add the researcher(s).</p>",
             "description_nl": "<p>Werkt er binnen de UU nog iemand mee aan de studie? Zo ja, voeg onderzoeker(s) toe.</p>",
             "required": false,
             "_order": 2
@@ -87,8 +87,8 @@
             "text_nl": "Medeonderzoekers buiten UU",
             "step": 2,
             "form": 1,
-            "description": "<p>Are any individuals outside UU involved in the study? If yes, please add the researcher(s).</p>",
-            "description_en": "<p>Are any individuals outside UU involved in the study? If yes, please add the researcher(s).</p>",
+            "description": "<p>Are any individuals outside UU involved in the study? If so, please add the researcher(s).</p>",
+            "description_en": "<p>Are any individuals outside UU involved in the study? If so, please add the researcher(s).</p>",
             "description_nl": "<p>Werkt er buiten de UU nog iemand mee aan de studie? Zo ja, voeg onderzoeker(s) toe.</p>",
             "required": false,
             "_order": 3
