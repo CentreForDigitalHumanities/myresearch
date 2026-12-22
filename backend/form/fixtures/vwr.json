@@ -68,9 +68,9 @@
             "text_nl": "Medeonderzoeker(s) UU",
             "step": 2,
             "form": 1,
-            "description": "<p>Who else at UU is collaborating on the study?</p>",
-            "description_en": "<p>Who else at UU is collaborating on the study?</p>",
-            "description_nl": "<p>Wie werkt er binnen de UU nog meer mee aan de studie?</p>",
+            "description": "<p>Are any other individuals within UU involved in the study? If so, please add the researcher(s).</p>",
+            "description_en": "<p>Are any other individuals within UU involved in the study? If so, please add the researcher(s).</p>",
+            "description_nl": "<p>Werkt er binnen de UU nog iemand mee aan de studie? Zo ja, voeg onderzoeker(s) toe.</p>",
             "required": false,
             "_order": 2
         }
@@ -82,14 +82,14 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "Researchers outside UU",
-            "text_en": "Researchers outside UU",
-            "text_nl": "Onderzoekers buiten UU",
+            "text": "Co-researchers outside UU",
+            "text_en": "Co-researchers outside UU",
+            "text_nl": "Medeonderzoekers buiten UU",
             "step": 2,
             "form": 1,
-            "description": "<p>Who else is responsible for the study outside the UU? (Leave this field blank if not applicable.)</p>",
-            "description_en": "<p>Who else is responsible for the study outside the UU? (Leave this field blank if not applicable.)</p>",
-            "description_nl": "<p>Wie werkt er buiten de UU nog meer mee aan de studie? (Laat dit veld leeg als niet van toepassing.)</p>",
+            "description": "<p>Are any individuals outside UU involved in the study? If so, please add the researcher(s).</p>",
+            "description_en": "<p>Are any individuals outside UU involved in the study? If so, please add the researcher(s).</p>",
+            "description_nl": "<p>Werkt er buiten de UU nog iemand mee aan de studie? Zo ja, voeg onderzoeker(s) toe.</p>",
             "required": false,
             "_order": 3
         }
@@ -163,9 +163,9 @@
             "text_nl": "Begindatum",
             "step": 4,
             "form": 1,
-            "description": "<p>You start collecting personal data on this date. Note: if approval from the FETC is required, you must allow for a lead time of 3 to 4 weeks.</p>",
-            "description_en": "<p>You start collecting personal data on this date. Note: if approval from the FETC is required, you must allow for a lead time of 3 to 4 weeks.</p>",
-            "description_nl": "<p>Dit is de datum waarop je begint met het verzamelen van persoonsgegevens. Let op: is toetsing door de FETC verplicht of gewenst? Houd dan ook rekening met de doorlooptijd van de FETC (3 tot 4 weken).</p>",
+            "description": "<p>You start collecting personal data on this date. Note: if approval from the FETC is required, you must allow for a lead time of at least 3 to 4 weeks.</p>",
+            "description_en": "<p>You start collecting personal data on this date. Note: if approval from the FETC is required, you must allow for a lead time of at least 3 to 4 weeks.</p>",
+            "description_nl": "<p>Dit is de datum waarop je begint met het verzamelen van persoonsgegevens. Let op: is toetsing door de FETC verplicht of gewenst? Houd dan ook rekening met de doorlooptijd van de FETC (minimaal 3 tot 4 weken).</p>",
             "required": true,
             "_order": 0
         }
@@ -196,9 +196,9 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "Research question",
-            "text_en": "Research question",
-            "text_nl": "Onderzoeksvraag",
+            "text": "Purpose",
+            "text_en": "Purpose",
+            "text_nl": "Doel",
             "step": 5,
             "form": 1,
             "description": "<p>What is the central question you wish to answer in this study, or what do you wish to achieve with it?</p>",
@@ -234,8 +234,8 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "Which groups of data subjects are there?",
-            "text_en": "Which groups of data subjects are there?",
+            "text": "Which groups of data subjects are involved?",
+            "text_en": "Which groups of data subjects are involved?",
             "text_nl": "Welke groepen datasubjecten zijn er?",
             "step": 6,
             "form": 1,
@@ -386,8 +386,8 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "Possible audio and video files will be kept after transcribing.",
-            "text_en": "Possible audio and video files will be kept after transcribing.",
+            "text": "Possible audio and video recordings will be kept after transcribing.",
+            "text_en": "Possible audio and video recordings will be kept after transcribing.",
             "text_nl": "Eventuele audio- en video-opnamen worden na het transcriberen bewaard.",
             "step": 8,
             "form": 1,
@@ -429,9 +429,9 @@
             "text_nl": "Ontvangers",
             "step": 9,
             "form": 1,
-            "description": "<p>Every external person, group or organisation that receives personal data needs to be named here.</p>",
-            "description_en": "<p>Every external person, group or organisation that receives personal data needs to be named here.</p>",
-            "description_nl": "<p style=\"margin-bottom: 0.11in;\">Geef hier elke persoon of organisatie op aan wie jij de op de vorige pagina’s gespecificeerde persoonsgegevens verstrekt.</p>",
+            "description": "<p>Does any individual, group or organisation receive personal data? If so, please specify this here.</p>",
+            "description_en": "<p>Does any individual, group or organisation receive personal data? If so, please specify this here.</p>",
+            "description_nl": "<p style=\"margin-bottom: 0.11in;\">Is er een persoon, groep of instantie die persoonsgegevens ontvangt? Zo ja, dan moet je dat hier aangegeven.</p>",
             "required": false,
             "_order": 0
         }
@@ -771,9 +771,9 @@
             "text_nl": "Geef een beschrijvende naam aan de groep datasubjecten.",
             "step": 15,
             "form": 1,
-            "description": "<p>E. g.: \"Police officers, 40 and up\" or \"children with autism\"</p>",
-            "description_en": "<p>E. g.: \"Police officers, 40 and up\" or \"children with autism\"</p>",
-            "description_nl": "<p>Bijvoorbeeld: \"Politieagenten, 40+\" of \"Kinderen met autisme\"</p>",
+            "description": "<p>E. g.: \"Police officers\" or \"children with autism\"</p>",
+            "description_en": "<p>E. g.: \"Police officers\" or \"children with autism\"</p>",
+            "description_nl": "<p>Bijvoorbeeld: \"Politieagenten\" of \"Kinderen met autisme\"</p>",
             "required": true,
             "_order": 0
         }
@@ -927,7 +927,7 @@
             "description_en": "<div>Which exception applies to the processing of special categories of personal data? Please explain if asked.</div>\r\n<div>&nbsp;</div>\r\n<div>You have discussed your response with the privacy officer.</div>",
             "description_nl": "<div>Op welke uitzonderingsgrond is de verwerking van bijzondere persoonsgegevens gebaseerd? Geef desgevraagd uitleg.</div>\r\n<div>&nbsp;</div>\r\n<div>Over het antwoord heb je overlegd met de privacy officer.</div>",
             "required": true,
-            "_order": 10
+            "_order": 8
         }
     },
     {
@@ -946,7 +946,7 @@
             "description_en": "",
             "description_nl": "",
             "required": true,
-            "_order": 11
+            "_order": 9
         }
     },
     {
@@ -965,7 +965,7 @@
             "description_en": "<div>If you do not have consent, on what exception is the processing of special personal data based? Please explain if necessary.</div>\r\n<div>&nbsp;</div>\r\n<div>You have discussed your response with the privacy officer.</div>",
             "description_nl": "<div>Als je geen toestemming hebt, op welke uitzonderingsgrond is de verwerking van bijzondere persoonsgegevens dan gebaseerd? Geef uitleg waar nodig.</div>\r\n<div>&nbsp;</div>\r\n<div>Over het antwoord heb je overlegd met de privacy officer.</div>",
             "required": true,
-            "_order": 12
+            "_order": 10
         }
     },
     {
@@ -984,7 +984,7 @@
             "description_en": "",
             "description_nl": "",
             "required": true,
-            "_order": 13
+            "_order": 11
         }
     },
     {
@@ -1003,7 +1003,7 @@
             "description_en": "<p>Do you process any of the categories of sensitive personal data listed below of this group? If so, please check which ones.</p>",
             "description_nl": "<p>Verwerk je een van de onderstaande categorieën gevoelige persoonsgegevens van deze groep? Zo ja, vink aan welke.</p>",
             "required": false,
-            "_order": 14
+            "_order": 12
         }
     },
     {
@@ -1022,7 +1022,7 @@
             "description_en": "",
             "description_nl": "",
             "required": false,
-            "_order": 15
+            "_order": 13
         }
     },
     {
@@ -1041,7 +1041,7 @@
             "description_en": "",
             "description_nl": "",
             "required": true,
-            "_order": 16
+            "_order": 14
         }
     },
     {
@@ -1060,7 +1060,7 @@
             "description_en": "<p>Select all categories of personal data that you collect/proces of this group.</p>",
             "description_nl": "<p>Selecteer alle categorieën persoonsgegevens die je van deze groep verzamelt/verwerkt.</p>",
             "required": true,
-            "_order": 17
+            "_order": 15
         }
     },
     {
@@ -1079,7 +1079,7 @@
             "description_en": "",
             "description_nl": "",
             "required": true,
-            "_order": 19
+            "_order": 16
         }
     },
     {
@@ -1098,7 +1098,7 @@
             "description_en": "",
             "description_nl": "",
             "required": true,
-            "_order": 20
+            "_order": 17
         }
     },
     {
@@ -1117,7 +1117,7 @@
             "description_en": "",
             "description_nl": "",
             "required": true,
-            "_order": 21
+            "_order": 18
         }
     },
     {
@@ -1203,9 +1203,9 @@
             "is_repeatable": false,
             "annotation_key": null,
             "step_name_override": false,
-            "text": "This recipient is NOT based in the EU, Norway, Iceland or Liechtenstein.",
-            "text_en": "This recipient is NOT based in the EU, Norway, Iceland or Liechtenstein.",
-            "text_nl": "Deze ontvanger is NIET gevestigd in de EU, Noorwegen, IJsland of Liechtenstein.",
+            "text": "This recipient is based OUTSIDE the EU, Norway, Iceland or Liechtenstein.",
+            "text_en": "This recipient is based OUTSIDE the EU, Norway, Iceland or Liechtenstein.",
+            "text_nl": "Deze ontvanger is BUITEN de EU, Noorwegen, IJsland of Liechtenstein gevestigd.",
             "step": 17,
             "form": 1,
             "description": "",
@@ -1855,9 +1855,9 @@
             "create_text": "Add UU researcher",
             "create_text_en": "Add UU researcher",
             "create_text_nl": "Voeg UU-onderzoeker toe",
-            "none_yet_text": "No UU co-researchers",
-            "none_yet_text_en": "No UU co-researchers",
-            "none_yet_text_nl": "Geen UU-medeonderzoekers"
+            "none_yet_text": "No co-researchers from UU have been added.",
+            "none_yet_text_en": "No co-researchers from UU have been added.",
+            "none_yet_text_nl": "Er zijn geen UU-medeonderzoekers ingevuld"
         }
     },
     {
@@ -1868,9 +1868,9 @@
             "create_text": "Add researcher",
             "create_text_en": "Add researcher",
             "create_text_nl": "Voeg onderzoeker toe",
-            "none_yet_text": "No researchers",
-            "none_yet_text_en": "No researchers",
-            "none_yet_text_nl": "Geen onderzoekers"
+            "none_yet_text": "No co-researchers from outside UU have been added.",
+            "none_yet_text_en": "No co-researchers from outside UU have been added.",
+            "none_yet_text_nl": "Er zijn geen medeonderzoekers buiten de UU ingevuld."
         }
     },
     {
@@ -2417,9 +2417,9 @@
         "model": "form.selectoption",
         "pk": 119,
         "fields": {
-            "label": "Data about someone's health",
-            "label_en": "Data about someone's health",
-            "label_nl": "Gegevens over gezondheid",
+            "label": "Data about someone's health (e.g. dyslexia, trauma, medical records)",
+            "label_en": "Data about someone's health (e.g. dyslexia, trauma, medical records)",
+            "label_nl": "Gegevens over gezondheid (bijv. dyslexie, trauma, medisch dossier)",
             "default_selected": false,
             "question": 39,
             "_order": 6
@@ -2441,9 +2441,9 @@
         "model": "form.selectoption",
         "pk": 125,
         "fields": {
-            "label": "Criminal history data (criminal convictions or offences) of participants.",
-            "label_en": "Criminal history data (criminal convictions or offences) of participants.",
-            "label_nl": "Gegevens over het strafrechtelijk verleden (strafrechtelijke veroordelingen of strafbare feiten) van deelnemers.",
+            "label": "Someone’s criminal history data (criminal convictions or offences)",
+            "label_en": "Someone’s criminal history data (criminal convictions or offences)",
+            "label_nl": "Gegevens over iemands strafrechtelijk verleden (strafrechtelijke veroordelingen of strafbare feiten)",
             "default_selected": false,
             "question": 39,
             "_order": 8
@@ -3561,12 +3561,12 @@
         "pk": 5,
         "fields": {
             "is_repeatable": false,
-            "name": "Research goal",
-            "name_en": "Research goal",
-            "name_nl": "Onderzoeksdoel",
-            "description": null,
-            "description_en": null,
-            "description_nl": null,
+            "name": "Purpose",
+            "name_en": "Purpose",
+            "name_nl": "Doel",
+            "description": "<p>Under the GDPR, the processing of personal data must serve a clearly defined ‘purpose’.</p>\r\n<p>In scientific research, this often involves answering a research question, but other purposes, such as systematically mapping or documenting a particular phenomenon, are also possible.</p>",
+            "description_en": "<p>Under the GDPR, the processing of personal data must serve a clearly defined ‘purpose’.</p>\r\n<p>In scientific research, this often involves answering a research question, but other purposes, such as systematically mapping or documenting a particular phenomenon, are also possible.</p>",
+            "description_nl": "<p>Volgens de AVG moet het verwerken van persoonsgegevens een welomschreven ‘doel’ dienen.</p>\r\n<p>In wetenschappelijk onderzoek gaat dat vaak om het beantwoorden van een onderzoeksvraag, maar andere doelen, zoals het systematisch in kaart brengen van iets, zijn ook mogelijk.</p>",
             "slug": "research-goal",
             "form": 1,
             "parent": null,
@@ -3582,9 +3582,9 @@
             "name": "Data subjects",
             "name_en": "Data subjects",
             "name_nl": "Datasubjecten",
-            "description": "<div>In this step, you specify who the (living) people are whose personal data you will be processing. Individually, we refer to these people as 'data subjects', and as a group, we refer to them as 'data subject groups'. You must specify at least one group. There is no maximum.</div>\r\n<div>\r\n<p>For each group, we ask four things:</p>\r\n</div>\r\n<div>\r\n<ol>\r\n<li>The name you want to use for the relevant group.</li>\r\n<li>To which category these data subjects belong.</li>\r\n<li>Why it is necessary to use personal data of these data subjects.</li>\r\n<li>Which specific categories of personal data you will be processing, subdivided into special (extra sensitive), sensitive, and normal.</li>\r\n</ol>\r\n</div>",
-            "description_en": "<div>In this step, you specify who the (living) people are whose personal data you will be processing. Individually, we refer to these people as 'data subjects', and as a group, we refer to them as 'data subject groups'. You must specify at least one group. There is no maximum.</div>\r\n<div>\r\n<p>For each group, we ask four things:</p>\r\n</div>\r\n<div>\r\n<ol>\r\n<li>The name you want to use for the relevant group.</li>\r\n<li>To which category these data subjects belong.</li>\r\n<li>Why it is necessary to use personal data of these data subjects.</li>\r\n<li>Which specific categories of personal data you will be processing, subdivided into special (extra sensitive), sensitive, and normal.</li>\r\n</ol>\r\n</div>",
-            "description_nl": "<div>In deze stap geef je op wie de (levende) mensen zijn van wie je persoonsgegevens gaat verwerken. Individueel noemen we deze mensen 'datasubjecten' en als groep spreken we van 'datasubjectgroepen'. Je moet minimaal één groep opgeven. Er geldt geen maximum.</div>\r\n<div></div>\r\n<div>Per groep vragen we vier dingen:</div>\r\n<ol>\r\n<li>\r\n<div>De naam die je voor de desbetreffende groep wilt gebruiken.</div>\r\n</li>\r\n<li>\r\n<div>Tot welke categorie deze groep datasubjecten behoort.</div>\r\n</li>\r\n<li>\r\n<div>Waarom het noodzakelijk is om persoonsgegevens van deze datasubjecten te gebruiken.</div>\r\n</li>\r\n<li>\r\n<div>Welke specifieke categorieën persoonsgegevens je gaat verwerken, onderverdeeld in bijzonder (extra gevoelig), gevoelig en normaal.</div>\r\n</li>\r\n</ol>",
+            "description": "<div>In this step, you specify who the (living) people are whose personal data you will be processing. Individually, we refer to these people as 'data subjects', and as a group, we refer to them as 'data subject groups'. You must specify at least one group. There is no maximum.</div>\r\n<br>\r\n<div>For each group, we ask four things:</div>\r\n<ol>\r\n<li>The name you want to use for the relevant group.</li>\r\n<li>To which category these data subjects belong.</li>\r\n<li>Why it is necessary to use personal data of these data subjects.</li>\r\n<li>Which specific categories of personal data you will be processing, subdivided into special (extra sensitive), sensitive, and normal.</li>\r\n</ol>",
+            "description_en": "<div>In this step, you specify who the (living) people are whose personal data you will be processing. Individually, we refer to these people as 'data subjects', and as a group, we refer to them as 'data subject groups'. You must specify at least one group. There is no maximum.</div>\r\n<br>\r\n<div>For each group, we ask four things:</div>\r\n<ol>\r\n<li>The name you want to use for the relevant group.</li>\r\n<li>To which category these data subjects belong.</li>\r\n<li>Why it is necessary to use personal data of these data subjects.</li>\r\n<li>Which specific categories of personal data you will be processing, subdivided into special (extra sensitive), sensitive, and normal.</li>\r\n</ol>",
+            "description_nl": "<div>In deze stap geef je op wie de (levende) mensen zijn van wie je persoonsgegevens gaat verwerken. Individueel noemen we deze mensen 'datasubjecten' en als groep spreken we van 'datasubjectgroepen'. Je moet minimaal één groep opgeven. Er geldt geen maximum.</div>\r\n<br>\r\n<div>Per groep vragen we vier dingen:</div>\r\n<ol>\r\n<li>\r\n<div>De naam die je voor de desbetreffende groep wilt gebruiken.</div>\r\n</li>\r\n<li>\r\n<div>Tot welke categorie deze groep datasubjecten behoort.</div>\r\n</li>\r\n<li>\r\n<div>Waarom het noodzakelijk is om persoonsgegevens van deze datasubjecten te gebruiken.</div>\r\n</li>\r\n<li>\r\n<div>Welke specifieke categorieën persoonsgegevens je gaat verwerken, onderverdeeld in bijzonder (extra gevoelig), gevoelig en normaal.</div>\r\n</li>\r\n</ol>",
             "slug": "data-subjects",
             "form": 1,
             "parent": null,
@@ -3618,9 +3618,9 @@
             "name": "Recipients",
             "name_en": "Recipients",
             "name_nl": "Ontvangers",
-            "description": "<p>By recipients, we mean: individuals or institutions outside Utrecht University with whom you share your previously provided personal data. This includes other universities, clients, data scientists, or other external institutions.</p>",
-            "description_en": "<p>By recipients, we mean: individuals or institutions outside Utrecht University with whom you share your previously provided personal data. This includes other universities, clients, data scientists, or other external institutions.</p>",
-            "description_nl": "<p>Onder ontvangers verstaan we: personen of instellingen buiten de Universiteit Utrecht met wie je de eerder opgegeven persoonsgegevens deelt. Denk aan andere universiteiten, aan opdrachtgevers, data scientists of andere externe instellingen.</p>",
+            "description": "<p>By recipients, we mean: individuals or institutions outside Utrecht University with whom you share personal data you specified earlier in this registration. This includes other universities, clients, data scientists, or other external institutions.</p>\r\n<p>Before completing this section, we recommend contacting the Privacy Officer for advice, unless you have already done so or are familiar with the process from previous experience.</p>",
+            "description_en": "<p>By recipients, we mean: individuals or institutions outside Utrecht University with whom you share personal data you specified earlier in this registration. This includes other universities, clients, data scientists, or other external institutions.</p>\r\n<p>Before completing this section, we recommend contacting the Privacy Officer for advice, unless you have already done so or are familiar with the process from previous experience.</p>",
+            "description_nl": "<p>Onder ontvangers verstaan we: personen of instellingen buiten de Universiteit Utrecht met wie je de eerder opgegeven persoonsgegevens deelt. Denk aan andere universiteiten, opdrachtgevers, data scientists of andere externe instellingen.</p>\r\n<p>Voordat je dit invult is het advies om hierover contact op te nemen met de privacy officer, tenzij je dat al hebt gedaan of tenzij je precies weet wat je doet omdat je het al eerder gedaan hebt.</p>",
             "slug": "recipients",
             "form": 1,
             "parent": null,
@@ -3654,9 +3654,9 @@
             "name": "Security",
             "name_en": "Security",
             "name_nl": "Beveiliging",
-            "description": "<p>In this step, you can indicate which technical and organizational measures you have taken or will take to protect the personal data in your study. You can add your own measures if necessary. Note: Not all measures below may be relevant to your study.</p>",
-            "description_en": "<p>In this step, you can indicate which technical and organizational measures you have taken or will take to protect the personal data in your study. You can add your own measures if necessary. Note: Not all measures below may be relevant to your study.</p>",
-            "description_nl": "<p>In deze stap kun je aangeven welke technische en organisatorische maatregelen je hebt genomen of gaat nemen om de persoonsgegevens binnen je studie te beveiligen. Indien nodig kun je zelf maatregelen toevoegen. Let op: Wellicht zijn niet alle onderstaande maatregelen relevant voor jouw studie.</p>",
+            "description": "<p>In this step, you can indicate which technical and organizational measures you have taken or will take to protect the personal data in your study. You can add your own measures if necessary.</p>\r\n<div>Note:</div>\r\n<ol>\r\n<li>Not all measures below may be relevant to your study.</li>\r\n<li>The measures specified here should cover all measures implemented when collecting, processing and storing data. You cannot specify separate measures for each of these processing activities.</li>\r\n</ol>",
+            "description_en": "<p>In this step, you can indicate which technical and organizational measures you have taken or will take to protect the personal data in your study. You can add your own measures if necessary.</p>\r\n<div>Note:</div>\r\n<ol>\r\n<li>Not all measures below may be relevant to your study.</li>\r\n<li>The measures specified here should cover all measures implemented when collecting, processing and storing data. You cannot specify separate measures for each of these processing activities.</li>\r\n</ol>",
+            "description_nl": "<p>In deze stap kun je aangeven welke technische en organisatorische maatregelen je hebt genomen of gaat nemen om de persoonsgegevens binnen je studie te beveiligen. Indien nodig kun je zelf maatregelen toevoegen.</p>\r\n<div>Let op:</div>\r\n<ol>\r\n<li>Wellicht zijn niet alle onderstaande maatregelen relevant voor jouw studie.</li>\r\n<li>De maatregelen die je hier opgeeft, zijn de som van alle maatregelen die je neemt bij het verzamelen, verwerken en opslaan van gegevens. Je kunt de maatregelen niet uitsplitsen op grond van de verschillende verwerkingsactiviteiten.</li>\r\n</ol>",
             "slug": "security",
             "form": 1,
             "parent": null,
@@ -3816,9 +3816,9 @@
             "text": "What do we mean by 'a study'?",
             "text_en": "What do we mean by 'a study'?",
             "text_nl": "Wat verstaan we onder een studie?",
-            "content": "<p>In this application, we mean by 'study' (subproject, work package) research that is defined in terms of content and time and aims to answer a specific research question, with specific participant groups and specific methods. For more information, see the <a href=\"/notes/faq\" target=\"_blank\" rel=\"noopener\">FAQ</a>.</p>",
-            "content_en": "<p>In this application, we mean by 'study' (subproject, work package) research that is defined in terms of content and time and aims to answer a specific research question, with specific participant groups and specific methods. For more information, see the <a href=\"/notes/faq\" target=\"_blank\" rel=\"noopener\">FAQ</a>.</p>",
-            "content_nl": "<p>Onder studie (deelproject, werkpakket) verstaan we in deze applicatie een inhoudelijk en in de tijd afgebakend onderzoek dat een specifieke onderzoeksvraag beoogt te beantwoorden, met specifieke deelnemersgroepen en specifieke methoden. Voor meer informatie zie de <a href=\"/notes/faq\" target=\"_blank\" rel=\"noopener\">FAQ</a>.</p>",
+            "content": "<p>In this application, we mean by 'study' (subproject, work package) research that is defined in terms of content and time and aims to answer a specific research question, with specific participant groups and specific methods. For more information, see the <a href=\"../../../../../notes/faq\" target=\"_blank\" rel=\"noopener\">FAQ</a>.</p>",
+            "content_en": "<p>In this application, we mean by 'study' (subproject, work package) research that is defined in terms of content and time and aims to answer a specific research question, with specific participant groups and specific methods. For more information, see the <a href=\"../../../../../notes/faq\" target=\"_blank\" rel=\"noopener\">FAQ</a>.</p>",
+            "content_nl": "<p>Onder 'studie' (deelproject, werkpakket) verstaan we in deze applicatie een inhoudelijk en in de tijd afgebakend onderzoek dat een specifieke onderzoeksvraag beoogt te beantwoorden, met specifieke deelnemersgroepen en specifieke methoden. Voor meer informatie zie de <a href=\"../../../../../notes/faq\" target=\"_blank\" rel=\"noopener\">FAQ</a>.</p>",
             "_order": 0
         }
     },
@@ -3830,9 +3830,9 @@
             "text": "What happens to the data I enter?",
             "text_en": "What happens to the data I enter?",
             "text_nl": "Wat gebeurt er met de data die ik invoer?",
-            "content": "<p>The data that you enter will be checked where needed and completed by the privacy officer. As soon as all data have correctly been registered, your registration in the processing register is legally valid. This registration can be viewed by the management of your faculty, by the co-researchers that you yourself have added, by the data protection officer and by the privacy officer. If needed, the registration can be reopened by you or by the privacy officer.</p>",
-            "content_en": "<p>The data that you enter will be checked where needed and completed by the privacy officer. As soon as all data have correctly been registered, your registration in the processing register is legally valid. This registration can be viewed by the management of your faculty, by the co-researchers that you yourself have added, by the data protection officer and by the privacy officer. If needed, the registration can be reopened by you or by the privacy officer.</p>",
-            "content_nl": "<p>De data die je invoert, worden gecontroleerd en waar nodig aangevuld door de privacy officer. Zodra alle data naar behoren zijn ingevuld, is er sprake van een rechtsgeldige registratie in het verwerkingsregister. Deze registratie kan in ieder geval worden ingezien door het management van je faculteit, door de collega-onderzoekers die je zelf opgeeft, door de functionaris voor gegevensbescherming en door de privacy officers van de UU. Indien nodig kan de registratie door jou of de privacy officer worden heropend om wijzigingen aan te brengen.</p>",
+            "content": "<p>The data that you enter will be checked where needed and completed by the privacy officer. As soon as all data have correctly been registered, your registration in the processing register is legally valid. This registration can be viewed by the management of your faculty, by the co-researchers that you yourself have added, by the UU data protection officer (DPO) and privacy officers (POs). If needed, the registration can be reopened by you or by the privacy officer.</p>",
+            "content_en": "<p>The data that you enter will be checked where needed and completed by the privacy officer. As soon as all data have correctly been registered, your registration in the processing register is legally valid. This registration can be viewed by the management of your faculty, by the co-researchers that you yourself have added, by the UU data protection officer (DPO) and privacy officers (POs). If needed, the registration can be reopened by you or by the privacy officer.</p>",
+            "content_nl": "<p>De data die je invoert, worden gecontroleerd en waar nodig aangevuld door de privacy officer. Zodra alle data naar behoren zijn ingevuld, is er sprake van een rechtsgeldige registratie in het verwerkingsregister. Deze registratie kan in ieder geval worden ingezien door het management van je faculteit, door de collega-onderzoekers die je zelf opgeeft, en door de functionaris voor gegevensbescherming (FG) en de privacy officers (PO's) van de UU. Indien nodig kan de registratie door jou of de privacy officer worden heropend om wijzigingen aan te brengen.</p>",
             "_order": 1
         }
     },
@@ -3872,9 +3872,9 @@
             "text": "How do we define co-researchers?",
             "text_en": "How do we define co-researchers?",
             "text_nl": "Wat zijn medeonderzoekers?",
-            "content": "<p>Co-researchers are those who have been involved in this (part of the) research from the start, and with whom we may have to set up an agreement about joint responsibility.</p>",
-            "content_en": "<p>Co-researchers are those who have been involved in this (part of the) research from the start, and with whom we may have to set up an agreement about joint responsibility.</p>",
-            "content_nl": "<p>Medeonderzoekers zijn mensen die al vanaf het begin bij dit specifieke (deel-) onderzoek betrokken zijn en met wie we eventueel een regeling of overeenkomst inzake gezamenlijke verantwoordelijkheid moeten aangaan.</p>",
+            "content": "<p>Co-researchers are those who have been involved in this (part of the) research from the start. In certain cases, an arrangement or agreement on joint controllership must be established for co-researchers from outside Utrecht University (UU).</p>",
+            "content_en": "<p>Co-researchers are those who have been involved in this (part of the) research from the start. In certain cases, an arrangement or agreement on joint controllership must be established for co-researchers from outside Utrecht University (UU).</p>",
+            "content_nl": "<p>Medeonderzoekers zijn mensen die al vanaf het begin bij dit specifieke (deel-) onderzoek betrokken zijn. Voor medeonderzoekers van buiten de UU moet in bepaalde gevallen een regeling of overeenkomst inzake gezamenlijke verantwoordelijkheid worden opgesteld.</p>",
             "_order": 1
         }
     },
@@ -3925,9 +3925,9 @@
         "pk": 15,
         "fields": {
             "step": 3,
-            "text": "Do 'faculty' and 'department' refer to the researcher with final responsibility or to the study?",
-            "text_en": "Do 'faculty' and 'department' refer to the researcher with final responsibility or to the study?",
-            "text_nl": "Hebben de faculteit en het departement betrekking op de eindverantwoordelijke onderzoeker of op de studie?",
+            "text": "Which faculty and department should I enter?",
+            "text_en": "Which faculty and department should I enter?",
+            "text_nl": "Welke faculteit en departement moet ik invullen?",
             "content": "<p>This concerns the faculty/department of the researcher with final responsibility.</p>",
             "content_en": "<p>This concerns the faculty/department of the researcher with final responsibility.</p>",
             "content_nl": "<p>Het gaat om de faculteit/het departement van de eindverantwoordelijke onderzoeker.</p>",
@@ -3995,12 +3995,12 @@
         "pk": 20,
         "fields": {
             "step": 5,
-            "text": "What do we mean by research goal?",
-            "text_en": "What do we mean by research goal?",
-            "text_nl": "Wat wordt bedoeld met onderzoeksdoel?",
-            "content": "<p>The research goal can mean two things:</p>\r\n<ol>\r\n<li>the research question you want to answer or the hypothesis you want to prove;</li>\r\n<li>that which you aim to achieve with this study (for example a systematic overview of something).</li>\r\n</ol>",
-            "content_en": "<p>The research goal can mean two things:</p>\r\n<ol>\r\n<li>the research question you want to answer or the hypothesis you want to prove;</li>\r\n<li>that which you aim to achieve with this study (for example a systematic overview of something).</li>\r\n</ol>",
-            "content_nl": "<p>Het onderzoeksdoel kan twee dingen betekenen:</p>\r\n<ol>\r\n<li>de onderzoeksvraag die je wilt beantwoorden of de hypothese die je wilt bewijzen;</li>\r\n<li>datgene wat je met je studie wilt bereiken (bijvoorbeeld een systematisch overzicht van iets).</li>\r\n</ol>",
+            "text": "What do we mean by 'purpose'?",
+            "text_en": "What do we mean by 'purpose'?",
+            "text_nl": "Wat wordt bedoeld met 'doel'?",
+            "content": "<p>The (research) purpose can mean two things:</p>\r\n<ol>\r\n<li>the research question you want to answer or the hypothesis you want to prove;</li>\r\n<li>that which you aim to achieve with this study (for example a systematic overview of something).</li>\r\n</ol>",
+            "content_en": "<p>The (research) purpose can mean two things:</p>\r\n<ol>\r\n<li>the research question you want to answer or the hypothesis you want to prove;</li>\r\n<li>that which you aim to achieve with this study (for example a systematic overview of something).</li>\r\n</ol>",
+            "content_nl": "<p>Het (onderzoeks)doel kan twee dingen betekenen:</p>\r\n<ol>\r\n<li>de onderzoeksvraag die je wilt beantwoorden of de hypothese die je wilt bewijzen;</li>\r\n<li>datgene wat je met je studie wilt bereiken (bijvoorbeeld een systematisch overzicht van iets).</li>\r\n</ol>",
             "_order": 0
         }
     },
@@ -4009,11 +4009,11 @@
         "pk": 21,
         "fields": {
             "step": 5,
-            "text": "When do I have multiple goals?",
-            "text_en": "When do I have multiple goals?",
+            "text": "When do I have multiple purposes?",
+            "text_en": "When do I have multiple purposes?",
             "text_nl": "Wanneer heb ik meerdere doelen?",
-            "content": "<p>There are multiple goals when your research questions, hypotheses or things you want to achieve cannot be grouped under a single denominator.</p>",
-            "content_en": "<p>There are multiple goals when your research questions, hypotheses or things you want to achieve cannot be grouped under a single denominator.</p>",
+            "content": "<p>There are multiple purposes when your research questions, hypotheses or things you want to achieve cannot be grouped under a single denominator.</p>",
+            "content_en": "<p>There are multiple purposes when your research questions, hypotheses or things you want to achieve cannot be grouped under a single denominator.</p>",
             "content_nl": "<p>Er is sprake van meerdere doelen als je onderzoeksvragen, je hypothesen of de dingen die je wilt bereiken, niet onder één noemer te vatten zijn.</p>",
             "_order": 1
         }
@@ -4029,7 +4029,7 @@
             "content": "<p>Personal data are data that say something about a living person. Think of name, address, age, and sex. But also for example audio or video recordings, anwers to questions, observations and notes. Data are only personal data if they can be traced back to a person.</p>",
             "content_en": "<p>Personal data are data that say something about a living person. Think of name, address, age, and sex. But also for example audio or video recordings, anwers to questions, observations and notes. Data are only personal data if they can be traced back to a person.</p>",
             "content_nl": "<p>Persoonsgegevens zijn gegevens die iets zeggen over een levend persoon. Denk aan naam, adresgegevens, leeftijd, geslacht etc. Maar ook bijvoorbeeld audio- of video-opnamen, antwoorden op vragen, observaties en aantekeningen. Gegevens zijn alleen persoonsgegevens als ze terug te voeren zijn op een bepaalde persoon.</p>",
-            "_order": 0
+            "_order": 3
         }
     },
     {
@@ -4043,7 +4043,7 @@
             "content": "<p>Personal data are data such as \"Jan\", \"Yasmina\" or \"12-07-1934\". Categories of personal data are for example \"first name\" or \"birth date\". In the processing register you enter the categories of data, not the data itself.</p>",
             "content_en": "<p>Personal data are data such as \"Jan\", \"Yasmina\" or \"12-07-1934\". Categories of personal data are for example \"first name\" or \"birth date\". In the processing register you enter the categories of data, not the data itself.</p>",
             "content_nl": "<p>Persoonsgegevens zijn gegevens zoals \"Jan\", \"Yasmina\" of \"12-07-1934\". Categorieën persoonsgegevens zijn dan bijvoorbeeld \"Voornaam\" of \"Geboortedatum\". In het verwerkingsregister leg je alleen de categorieën vast, niet de persoonsgegevens zelf.</p>",
-            "_order": 1
+            "_order": 7
         }
     },
     {
@@ -4057,7 +4057,7 @@
             "content": "<p>In principle that is not allowed. The data you collect need to conform to the concrete goal. Collecting data just in case you may need it for a future research goal is not enough. You need concrete indications that you will need the data in the future.</p>",
             "content_en": "<p>In principle that is not allowed. The data you collect need to conform to the concrete goal. Collecting data just in case you may need it for a future research goal is not enough. You need concrete indications that you will need the data in the future.</p>",
             "content_nl": "<p>In principe niet. De gegevens die je verzamelt moeten beantwoorden aan het geformuleerde doel. Data alvast verzamelen met de gedachte dat er later misschien een onderzoeksvraag is waarvoor ze nodig zijn, is niet genoeg. Je moet concrete aanwijzingen hebben dat je de data in de toekomst nodig gaat hebben.</p>",
-            "_order": 2
+            "_order": 4
         }
     },
     {
@@ -4076,20 +4076,6 @@
     },
     {
         "model": "form.stepinfotext",
-        "pk": 26,
-        "fields": {
-            "step": 6,
-            "text": "Why do I need to enter 'categories' of data subjects?",
-            "text_en": "Why do I need to enter 'categories' of data subjects?",
-            "text_nl": "Waarom moet ik 'categorieën' datasubjecten opgeven?",
-            "content": "<p>Data subjects are individual persons with their own name. Categories of data subjects are persons that can be grouped together. For example students, UU-colleagues, children with dyslexia, or police officers. Be as specific as possible when grouping data subjects.</p>",
-            "content_en": "<p>Data subjects are individual persons with their own name. Categories of data subjects are persons that can be grouped together. For example students, UU-colleagues, children with dyslexia, or police officers. Be as specific as possible when grouping data subjects.</p>",
-            "content_nl": "<p>Datasubjecten zijn individuele personen met een eigen naam. Categorieën datasubjecten zijn groepen personen die binnen eenzelfde categorie vallen. Bijvoorbeeld: studenten, UU-medewerkers, kinderen met dyslexie of politieambtenaren. Wees bij het opgeven van categorieën datasubjecten zo specifiek mogelijk.</p>",
-            "_order": 1
-        }
-    },
-    {
-        "model": "form.stepinfotext",
         "pk": 27,
         "fields": {
             "step": 15,
@@ -4099,7 +4085,7 @@
             "content": "<p>No, you do not have to do so. You only have to enter the categories for data subjects whose personal data you process. There can be multiple different groups data subjects per category. For example at participants you can have teachers and students.</p>",
             "content_en": "<p>No, you do not have to do so. You only have to enter the categories for data subjects whose personal data you process. There can be multiple different groups data subjects per category. For example at participants you can have teachers and students.</p>",
             "content_nl": "<div>Nee, dat hoeft niet. Je moet alleen die categorieën datasubjecten opgeven van wie je persoonsgegevens verwerkt. Per categorie kunnen dat wel meerdere, verschillende, groepen datasubjecten zijn, bijv. bij 'Deelnemers, d.w.z. personen die bewust deelnemen aan het onderzoek': docenten en leerlingen.</div>",
-            "_order": 3
+            "_order": 2
         }
     },
     {
@@ -4113,7 +4099,7 @@
             "content": "<p>The shown data subject categories are expected to be complete. If you think you are unable to proceed please contact the privacy officer.</p>",
             "content_en": "<p>The shown data subject categories are expected to be complete. If you think you are unable to proceed please contact the privacy officer.</p>",
             "content_nl": "<p>De opgevoerde categorieën datasubjecten worden geacht uitputtend te zijn. Mocht je desondanks de indruk hebben niet door te kunnen, neem dan contact op met de privacy officer.</p>",
-            "_order": 4
+            "_order": 1
         }
     },
     {
@@ -4152,9 +4138,9 @@
             "text": "Which software has been approved by the UU?",
             "text_en": "Which software has been approved by the UU?",
             "text_nl": "Welke software is goedgekeurd door de UU?",
-            "content": "<p>Please consult the <a href=\"https://tools.uu.nl/tooladvisor/\" target=\"_blank\" rel=\"noopener\">Tooladvisor</a>. Do keep in mind that the Tooladvisor is not always up to date. If you have any questions, please contact the <a href='mailto:servicedesk@uu.nl'>IT Service Desk</a>(030-253 4500).</p>",
-            "content_en": "<p>Please consult the <a href=\"https://tools.uu.nl/tooladvisor/\" target=\"_blank\" rel=\"noopener\">Tooladvisor</a>. Do keep in mind that the Tooladvisor is not always up to date. If you have any questions, please contact the <a href='mailto:servicedesk@uu.nl'>IT Service Desk</a>(030-253 4500).</p>",
-            "content_nl": "<p>Raadpleeg de <a href=\"https://tools.uu.nl/tooladvisor/\" target=\"_blank\" rel=\"noopener\">Tooladvisor</a>. Houd er rekening mee dat de Tooladvisor niet altijd actueel is. Voor vragen kun je terecht bij de <a href='mailto:servicedesk@uu.nl'>IT Service Desk</a>(030-253 4500).</p>",
+            "content": "<p>Please consult the <a href=\"https://tools.uu.nl/tooladvisor/\" target=\"_blank\" rel=\"noopener\">Tooladvisor</a>. Do keep in mind that the Tooladvisor is not always up to date. If you have any questions, please contact the <a href=\"mailto:servicedesk@uu.nl\">IT Service Desk</a> (030-253 4500).</p>",
+            "content_en": "<p>Please consult the <a href=\"https://tools.uu.nl/tooladvisor/\" target=\"_blank\" rel=\"noopener\">Tooladvisor</a>. Do keep in mind that the Tooladvisor is not always up to date. If you have any questions, please contact the <a href=\"mailto:servicedesk@uu.nl\">IT Service Desk</a> (030-253 4500).</p>",
+            "content_nl": "<p>Raadpleeg de <a href=\"https://tools.uu.nl/tooladvisor/\" target=\"_blank\" rel=\"noopener\">Tooladvisor</a>. Houd er rekening mee dat de Tooladvisor niet altijd actueel is. Voor vragen kun je terecht bij de <a href=\"mailto:servicedesk@uu.nl\">IT Service Desk</a> (030-253 4500).</p>",
             "_order": 1
         }
     },
@@ -4267,7 +4253,7 @@
             "content": "<div>\"Participants\" refers to participants in the classical sense of the word. For example, people you interview, people who fill out a questionnaire, or people you subject to certain tests.</div>\r\n<div>&nbsp;</div>\r\n<div>\"People who do not (necessarily) know that research is being conducted on them\" are, for example, people whose data you \"scrape\" on social media or people you secretly record in public spaces.</div>\r\n<div>&nbsp;</div>\r\n<div>\"People who are otherwise involved\" are, for example, the parents of participating children (if you ask them to consent to their child's participation or personal data processing) or location holders who are asked permission for the use of their location.</div>",
             "content_en": "<div>\"Participants\" refers to participants in the classical sense of the word. For example, people you interview, people who fill out a questionnaire, or people you subject to certain tests.</div>\r\n<div>&nbsp;</div>\r\n<div>\"People who do not (necessarily) know that research is being conducted on them\" are, for example, people whose data you \"scrape\" on social media or people you secretly record in public spaces.</div>\r\n<div>&nbsp;</div>\r\n<div>\"People who are otherwise involved\" are, for example, the parents of participating children (if you ask them to consent to their child's participation or personal data processing) or location holders who are asked permission for the use of their location.</div>",
             "content_nl": "<div>Onder \"Deelnemers\" wordt verstaan: participanten in de klassieke zin van het woord. Bijvoorbeeld mensen die je interviewt of mensen die een vragenlijst invullen of die je aan bepaalde tests onderwerpt.</div>\r\n<div>&nbsp;</div>\r\n<div>\"Personen die niet (noodzakelijkerwijs) weten dat er onderzoek naar hen wordt gedaan\" zijn bijvoorbeeld mensen van wie je data \"scrapet\" op social media of mensen van wie je in de publieke ruimte heimelijk opnamen maakt.</div>\r\n<div>&nbsp;</div>\r\n<div>\"Personen die anderszins betrokken zijn\" zijn bijvoorbeeld de ouders van deelnemende kinderen (als je hen vraagt om toestemming te geven voor de deelname van hun kind) of locatiehouders die toestemming moeten geven voor het gebruik van hun locatie.</div>",
-            "_order": 5
+            "_order": 0
         }
     },
     {
@@ -4281,7 +4267,7 @@
             "content": "<div>Special categories of personal data are data that are so sensitive that they are subject to extra protection under the General Data Protection Regulation (GDPR). You may only process these data under additional conditions, for example, if you have obtained consent or if the persons to whom the data relate (the data subjects) have made those data public themselves.</div>\r\n<div>&nbsp;</div>\r\n<div>The mentioned special categories of personal data must be interpreted \"broadly\". For the category regarding political opinions, for example, it is not necessary for someone to be a member of a political party. Any opinion someone holds about the organization or functioning of society is considered a special category of personal data.</div>",
             "content_en": "<div>Special categories of personal data are data that are so sensitive that they are subject to extra protection under the General Data Protection Regulation (GDPR). You may only process these data under additional conditions, for example, if you have obtained consent or if the persons to whom the data relate (the data subjects) have made those data public themselves.</div>\r\n<div>&nbsp;</div>\r\n<div>The mentioned special categories of personal data must be interpreted \"broadly\". For the category regarding political opinions, for example, it is not necessary for someone to be a member of a political party. Any opinion someone holds about the organization or functioning of society is considered a special category of personal data.</div>",
             "content_nl": "<div>Bijzondere persoonsgegevens zijn gegevens die zo gevoelig zijn dat ze onder de Algemene verordening gegevensbescherming (AVG) extra worden beschermd. Deze gegevens mag je alleen onder aanvullende voorwaarden verwerken, bijvoorbeeld als je er toestemming voor hebt gekregen of als degenen op wie de gegevens betrekking hebben (de datasubjecten) die gegevens zelf openbaar hebben gemaakt.</div>\r\n<div>&nbsp;</div>\r\n<div>De genoemde categorieën bijzondere persoonsgegevens moet je \"ruim\" interpreteren. Voor de categorie over politieke opvattingen is het bijvoorbeeld niet nodig dat iemand lid is van een politieke partij. Elke opvatting die iemand heeft over de inrichting of het functioneren van de maatschappij wordt gezien als een bijzonder persoonsgegeven.</div>",
-            "_order": 6
+            "_order": 5
         }
     },
     {
@@ -4334,9 +4320,9 @@
             "text": "What is the difference between anonymization and pseudonymization?",
             "text_en": "What is the difference between anonymization and pseudonymization?",
             "text_nl": "Wat is het verschil tussen anonimisering en pseudonimisering?",
-            "content": "<p>With anonymization, it is permanently impossible to link your research data to specific individuals. With pseudonymization, this is indeed possible, for example by replacing personal data in a data file with codes and storing the meaning of those codes in a separate key file. With anonymization, the GDPR no longer applies, whereas it does with pseudonymization. Pseudonymization is primarily a security method. See also the <a href='https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html' target='_blank'>Data Privacy Handbook</a></p>",
-            "content_en": "<p>With anonymization, it is permanently impossible to link your research data to specific individuals. With pseudonymization, this is indeed possible, for example by replacing personal data in a data file with codes and storing the meaning of those codes in a separate key file. With anonymization, the GDPR no longer applies, whereas it does with pseudonymization. Pseudonymization is primarily a security method. See also the <a href='https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html' target='_blank'>Data Privacy Handbook</a></p>",
-            "content_nl": "<p>Bij anonimisering is het definitief onmogelijk om jouw onderzoeksgegevens in verband te brengen met specifieke personen. Bij pseudonimisering is dat wél mogelijk, bijvoorbeeld door persoonsgegevens in een databestand te vervangen door codes en de betekenis van die codes op te slaan in een afzonderlijk sleutelbestand. Bij anonimisering geldt de AVG niet meer, bij pseudonimisering wel. Pseudonimisering is in de eerste plaats een beveiligingsmethode. Zie ook het <a href='https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html' target='_blank'>Data Privacy Handbook</a></p>",
+            "content": "<p>With anonymization, it is permanently impossible to link your research data to specific individuals. With pseudonymization, this is indeed possible, for example by replacing personal data in a data file with codes and storing the meaning of those codes in a separate key file. With anonymization, the GDPR no longer applies, whereas it does with pseudonymization. Pseudonymization is primarily a security method. See also the <a href=\"https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html\" target=\"_blank\" rel=\"noopener\">Data Privacy Handbook</a>.</p>",
+            "content_en": "<p>With anonymization, it is permanently impossible to link your research data to specific individuals. With pseudonymization, this is indeed possible, for example by replacing personal data in a data file with codes and storing the meaning of those codes in a separate key file. With anonymization, the GDPR no longer applies, whereas it does with pseudonymization. Pseudonymization is primarily a security method. See also the <a href=\"https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html\" target=\"_blank\" rel=\"noopener\">Data Privacy Handbook</a>.</p>",
+            "content_nl": "<p>Bij anonimisering is het definitief onmogelijk om jouw onderzoeksgegevens in verband te brengen met specifieke personen. Bij pseudonimisering is dat wél mogelijk, bijvoorbeeld door persoonsgegevens in een databestand te vervangen door codes en de betekenis van die codes op te slaan in een afzonderlijk sleutelbestand. Bij anonimisering geldt de AVG niet meer, bij pseudonimisering wel. Pseudonimisering is in de eerste plaats een beveiligingsmethode. Zie ook het <a href=\"https://utrechtuniversity.github.io/dataprivacyhandbook/pseudonymisation-anonymisation.html\" target=\"_blank\" rel=\"noopener\">Data Privacy Handbook</a>.</p>",
             "_order": 4
         }
     },
@@ -4351,7 +4337,7 @@
             "content": "<p>By making binding agreements with parties to whom we entrust personal data, the UU can enforce proper, secure, or lawful handling of that personal data by those parties.</p>",
             "content_en": "<p>By making binding agreements with parties to whom we entrust personal data, the UU can enforce proper, secure, or lawful handling of that personal data by those parties.</p>",
             "content_nl": "<p>Door bindende afspraken te maken met partijen aan wie we persoonsgegevens toevertrouwen, kan de UU die partijen dwingen tot een juiste, veilige of rechtmatige behandeling van die persoonsgegevens.</p>",
-            "_order": 5
+            "_order": 6
         }
     },
     {
@@ -4365,7 +4351,7 @@
             "content": "<p>If one department within an organization processes personal data that is also of interest to another department, but it is definitely not intended for that other department to see that data, management can impose a formal prohibition on that other department. In this way, the data is shielded internally within the organization. This is called a Chinese wall.</p>",
             "content_en": "<p>If one department within an organization processes personal data that is also of interest to another department, but it is definitely not intended for that other department to see that data, management can impose a formal prohibition on that other department. In this way, the data is shielded internally within the organization. This is called a Chinese wall.</p>",
             "content_nl": "<p>Als de ene afdeling binnen een organisatie persoonsgegevens verwerkt die ook interessant zijn voor een andere afdeling, maar het is beslist niet de bedoeling dat die andere afdeling die gegevens te zien krijgt, kan het management die andere afdeling een formeel verbod opleggen. Op die manier worden de gegevens intern binnen de organisatie afgeschermd. Dit wordt een Chinese wall genoemd.</p>",
-            "_order": 6
+            "_order": 10
         }
     },
     {
@@ -4392,7 +4378,7 @@
             "text_nl": "Wat is de basis voor doorgifte?",
             "content": "<p>The transfer of personal data to countries other than the EU countries, Norway, Iceland, and Liechtenstein (together the EEA) is prohibited in principle, but there are several exceptions to make it possible. Discuss with the privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) which exception applies to you.</p>",
             "content_en": "<p>The transfer of personal data to countries other than the EU countries, Norway, Iceland, and Liechtenstein (together the EEA) is prohibited in principle, but there are several exceptions to make it possible. Discuss with the privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> or <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) which exception applies to you.</p>",
-            "content_nl": "<p>Doorgifte van persoonsgegevens naar andere landen dan de EU-landen, Noorwegen, IJsland en Zwitserland (samen de EER) is in beginsel verboden, maar daarop gelden verschillende uitzonderingen. Bespreek met de privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> of <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) welke uitzondering voor jou in aanmerking komt.</p>",
+            "content_nl": "<p>Doorgifte van persoonsgegevens naar andere landen dan de EU-landen, Noorwegen, IJsland en Liechtenstein (samen de EER) is in beginsel verboden, maar daarop gelden verschillende uitzonderingen. Bespreek met de privacy officer (<a href=\"mailto:privacy.gw@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.gw@uu.nl</a> of <a href=\"mailto:privacy.rebo@uu.nl\" target=\"_blank\" rel=\"noopener\">privacy.rebo@uu.nl</a>) welke uitzondering voor jou in aanmerking komt.</p>",
             "_order": 1
         }
     },
@@ -4432,10 +4418,10 @@
             "text": "What do we mean by 'security protocol' and by 'project members?",
             "text_en": "What do we mean by 'security protocol' and by 'project members?",
             "text_nl": "Wat bedoelen we met een beveiligingsprotocol en met projectmedewerkers?",
-            "content": "<p>A security protocol contains agreements and instructions that everyone involved in a study must follow, such as transcription assistants, data stewards, and secretarial staff. The goal is to elevate security within the study to a level higher than the current baseline standard.&nbsp;</p>",
-            "content_en": "<p>A security protocol contains agreements and instructions that everyone involved in a study must follow, such as transcription assistants, data stewards, and secretarial staff. The goal is to elevate security within the study to a level higher than the current baseline standard.&nbsp;</p>",
-            "content_nl": "<p>Een beveiligingsprotocol bevat afspraken en instructies waaraan iedereen die bij een studie betrokken is zich moet houden, zoals onderzoekers, transcriptieassistenten, datastewards en secretariële medewerkers. Het doel is om de beveiliging binnen de studie naar een hoger niveau te brengen dan het geldende basisniveau.</p>",
-            "_order": 7
+            "content": "<p>A security protocol contains agreements and instructions that everyone involved in a study (i.e. every 'project staff member') must follow, such as transcription assistants, data stewards, and secretarial staff. The goal is to elevate security within the study to a level higher than the current baseline standard. </p>",
+            "content_en": "<p>A security protocol contains agreements and instructions that everyone involved in a study (i.e. every 'project staff member') must follow, such as transcription assistants, data stewards, and secretarial staff. The goal is to elevate security within the study to a level higher than the current baseline standard. </p>",
+            "content_nl": "<p>Een beveiligingsprotocol bevat afspraken en instructies waaraan iedereen die bij een studie betrokken is (dus elke 'projectmedewerker') zich moet houden, zoals onderzoekers, transcriptieassistenten, datastewards en secretariële medewerkers. Het doel is om de beveiliging binnen de studie naar een hoger niveau te brengen dan het geldende basisniveau.</p>",
+            "_order": 5
         }
     },
     {
@@ -4449,7 +4435,7 @@
             "content": "<p>If, as part of a study, you instruct a third party to process certain personal data on your behalf (e.g., analysis of responses), that third party is a \"processor,\" and you must enter into a data processing agreement with that party.</p>",
             "content_en": "<p>If, as part of a study, you instruct a third party to process certain personal data on your behalf (e.g., analysis of responses), that third party is a \"processor,\" and you must enter into a data processing agreement with that party.</p>",
             "content_nl": "<p>Als jij in het kader van een studie een externe partij opdracht geeft om namens jou bepaalde persoonsgegevens te verwerken (bijv. analyse van antwoorden), is die externe partij een 'verwerker' en moet je met die partij een verwerkersovereenkomst sluiten.</p>",
-            "_order": 8
+            "_order": 7
         }
     },
     {
@@ -4463,7 +4449,7 @@
             "content": "<p>If an external party provides the UU with personal data that the UU wishes to use for its own purposes, in this case, academic research, then that party may require the UU to sign a data supply agreement. Such agreement states what the UU may and may not do with those data. The same applies when the UU provides personal data to an external party that wishes to use these data for its own purposes.</p>",
             "content_en": "<p>If an external party provides the UU with personal data that the UU wishes to use for its own purposes, in this case, academic research, then that party may require the UU to sign a data supply agreement. Such agreement states what the UU may and may not do with those data. The same applies when the UU provides personal data to an external party that wishes to use these data for its own purposes.</p>",
             "content_nl": "<p>Als een externe partij persoonsgegevens aan de UU levert die de UU voor een eigen doel wil gebruiken, in dit geval voor wetenschappelijk onderzoek, kan die partij verlangen dat de UU een dataleveringsovereenkomst ondertekent. Daarin staat wat de UU wel en niet met de gegevens mag doen. Hetzelfde geldt wanneer de UU persoonsgegevens levert aan een externe partij die deze gegevens voor een eigen doel wil gebruiken.</p>",
-            "_order": 9
+            "_order": 8
         }
     },
     {
@@ -4477,7 +4463,7 @@
             "content": "<p>There are situations in which multiple organizations are jointly responsible for the processing of personal data, for example in a consortium. Those organizations must then reach an agreement or 'arrangement' that specifies, amongst other things, which organization is responsible for informing the data subjects and which organization the data subjects can contact to exercise their rights.&nbsp;</p>",
             "content_en": "<p>There are situations in which multiple organizations are jointly responsible for the processing of personal data, for example in a consortium. Those organizations must then reach an agreement or 'arrangement' that specifies, amongst other things, which organization is responsible for informing the data subjects and which organization the data subjects can contact to exercise their rights.&nbsp;</p>",
             "content_nl": "<p>Er zijn situaties waarin meerdere organisaties gezamenlijk verantwoordelijk zijn voor de verwerking van persoonsgegevens, bijvoorbeeld in een consortium. Die organisaties moeten dan tot een overeenkomst of 'regeling' komen waarin onder meer wordt vastgelegd welke organisatie verantwoordelijk is voor het informeren van de datasubjecten en bij welke organisatie de datasubjecten kunnen aankloppen om hun rechten uit te oefenen.</p>",
-            "_order": 10
+            "_order": 9
         }
     },
     {
@@ -4505,7 +4491,7 @@
             "content": "<p><span data-teams=\"true\">As a rule, the processing of special categories of personal data is prohibited. If you want to use such data despite this ban, you need a so-called legal exception. This is usually “the explicit consent of the data subject”, but other legal exceptions exist. These are listed in the form.</span></p>\r\n<p><span data-teams=\"true\">For more information, please contact the privacy officers.</span></p>",
             "content_en": "<p><span data-teams=\"true\">As a rule, the processing of special categories of personal data is prohibited. If you want to use such data despite this ban, you need a so-called legal exception. This is usually “the explicit consent of the data subject”, but other legal exceptions exist. These are listed in the form.</span></p>\r\n<p><span data-teams=\"true\">For more information, please contact the privacy officers.</span></p>",
             "content_nl": "<p style=\"margin-bottom: 0.11in;\">De verwerking van bijzondere persoonsgegevens is in principe verboden. Wil je dergelijke gegevens toch gebruiken, dan heb je een zg. uitzonderingsgrond nodig. Meestal is dit “de uitdrukkelijke toestemming van het datasubject”, maar er bestaan ook andere uitzonderingsgronden. Deze worden in het formulier opgesomd.</p>\r\n<p style=\"margin-bottom: 0.11in;\">Neem voor meer informatie contact op met de privacy officers.</p>",
-            "_order": 7
+            "_order": 6
         }
     },
     {
@@ -4516,17 +4502,6 @@
             "placeholder_en": "",
             "placeholder_nl": null,
             "lines": 5,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
-        "pk": 61,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 1,
             "is_email": false
         }
     },
@@ -4598,17 +4573,6 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 9,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 5,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
         "pk": 1,
         "fields": {
             "placeholder": "",
@@ -4620,7 +4584,7 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 27,
+        "pk": 61,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
@@ -4631,13 +4595,13 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 53,
+        "pk": 9,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
             "placeholder_nl": null,
-            "lines": 1,
-            "is_email": true
+            "lines": 5,
+            "is_email": false
         }
     },
     {
@@ -4686,6 +4650,50 @@
     },
     {
         "model": "form.textquestion",
+        "pk": 27,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 53,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
+            "is_email": true
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 28,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 1,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
+        "pk": 15,
+        "fields": {
+            "placeholder": "",
+            "placeholder_en": "",
+            "placeholder_nl": null,
+            "lines": 5,
+            "is_email": false
+        }
+    },
+    {
+        "model": "form.textquestion",
         "pk": 13,
         "fields": {
             "placeholder": "",
@@ -4708,23 +4716,12 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 28,
+        "pk": 29,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
             "placeholder_nl": null,
             "lines": 1,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
-        "pk": 15,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 5,
             "is_email": false
         }
     },
@@ -4752,7 +4749,7 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 29,
+        "pk": 30,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
@@ -4769,17 +4766,6 @@
             "placeholder_en": "",
             "placeholder_nl": null,
             "lines": 5,
-            "is_email": false
-        }
-    },
-    {
-        "model": "form.textquestion",
-        "pk": 30,
-        "fields": {
-            "placeholder": "",
-            "placeholder_en": "",
-            "placeholder_nl": null,
-            "lines": 1,
             "is_email": false
         }
     },
@@ -4807,7 +4793,7 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 16,
+        "pk": 32,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
@@ -4818,7 +4804,7 @@
     },
     {
         "model": "form.textquestion",
-        "pk": 32,
+        "pk": 16,
         "fields": {
             "placeholder": "",
             "placeholder_en": "",
@@ -4902,14 +4888,14 @@
     },
     {
         "model": "form.truefalsequestion",
-        "pk": 23,
+        "pk": 50,
         "fields": {
             "default_value": false
         }
     },
     {
         "model": "form.truefalsequestion",
-        "pk": 50,
+        "pk": 23,
         "fields": {
             "default_value": false
         }

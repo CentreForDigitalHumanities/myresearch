@@ -21,7 +21,7 @@ definePageMeta({
                     <p>
                         {{
                             $t(
-                                'MyResearch is a portal that supports researchers in preparing their research ("study").'
+                                'MyResearch is a portal that supports researchers in preparing their research (study).'
                             )
                         }}
                     </p>
@@ -36,16 +36,18 @@ definePageMeta({
                         <li class="mb-2"><strong>{{ $t("Why?") }}</strong>
                             {{
                                 $t(
-                                    "Some preparatory activities are required by law, while others are required by university or faculty policy."
+                                    "Some preparatory activities, such as completing the processing register and drawing up other GDPR documentation, are required by law. Others, such as drawing up a data management plan and applying for ethical assessment, stem from university or faculty policy."
                                 )
                             }}
                         </li>
                         <li class="mb-2"><strong>{{ $t("What?") }}</strong>
-                            {{
-                                $t(
-                                    "Currently, MyResearch consists of a processing register for personal data. In the future, you will also be able to generate data management plans and request ethical assessment here. The processing register is a requirement under the GDPR (General Data Protection Regulation)."
-                                )
-                            }}
+                            <i18n-t 
+                                keypath=" Currently, MyResearch consists of a {processingRegister} for personal data. In the future, you will also be able to generate data management plans and request ethical assessment here. The processing register is a requirement under the GDPR (General Data Protection Regulation)."
+                            >
+                                <template #processingRegister>
+                                    <em>{{ $t( "processing register" ) }}</em>
+                                </template>
+                            </i18n-t>
                         </li>
                     </ul>
                 </div>

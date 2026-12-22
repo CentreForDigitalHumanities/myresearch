@@ -40,7 +40,7 @@ class Command(BaseCommand):
         Loads the vwr form from a fixture
         """
 
-        fixtures = ["form/fixtures/vwr.json"]
+        fixtures = ["form/fixtures/vwr.json", "notes/fixtures/initial.json"]
 
         for fixture in fixtures:
             call_command("loaddata", fixture)
