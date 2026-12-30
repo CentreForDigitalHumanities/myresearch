@@ -43,6 +43,7 @@ INSTALLED_APPS = (
         "django_extensions",
         "cdh.core",
         "cdh.files",
+        "cdh.mail"
     ]
 )
 

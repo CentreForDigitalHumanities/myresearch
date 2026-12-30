@@ -1,0 +1,16 @@
+{% if EMAIL_ACCEPTATION_WARNING %}
+<p>
+    Please note: This is an email from the ACCEPTATION or TESTING version of
+    MyResearch. It can be safely ignored.
+</p>
+{% endif %}
+
+<p>
+    the study {{ study.reference }} - <em>{{study.title}}</em> has been
+    submitted in MyResearch.
+</p>
+<br />
+<p>
+    Click <a href="{{study_url}}">here</a> to view the study in MyResearch
+    and/or take further action (UU network required).
+</p>
